@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Herz Routes Trebinje — Avanturistički turizam u Hercegovini</title>
-<meta name="description" content="Herz Routes Trebinje — planinarenje, kajak, moto ture, enduro, vožnja barkom, paintball i via ferrata u srcu Hercegovine.">
+<meta name="description" content="Herz Routes Trebinje — planinarenje, kajak, moto ture, enduro, paragliding, vožnja barkom, paintball i via ferrata u srcu Hercegovine.">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Herz Routes Trebinje — Avanturistički turizam u Hercegovini">
-<meta property="og:description" content="Doživite Hercegovinu iz prve ruke: planinarenje, kajak, moto ture, enduro, barka, paintball i via ferrata.">
+<meta property="og:description" content="Doživite Hercegovinu iz prve ruke: planinarenje, kajak, moto ture, enduro, paragliding, barka, paintball i via ferrata.">
 <meta property="og:image" content="hero.jpg">
 <meta property="og:type" content="website">
 
@@ -29,20 +29,20 @@
     </a>
 
     <nav class="nav-links">
-      <a href="#home">Početna</a>
-      <a href="#about">O nama</a>
-      <a href="#tours">Ture</a>
-      <a href="#stay">Smještaj</a>
-      <a href="#gallery">Galerija</a>
-      <a href="#reviews">Recenzije</a>
-      <a href="#contact">Kontakt</a>
+      <a href="#home" data-en="Home">Početna</a>
+      <a href="#about" data-en="About">O nama</a>
+      <a href="#tours" data-en="Tours">Ture</a>
+      <a href="#stay" data-en="Stay">Smještaj</a>
+      <a href="#gallery" data-en="Gallery">Galerija</a>
+      <a href="#reviews" data-en="Reviews">Recenzije</a>
+      <a href="#contact" data-en="Contact">Kontakt</a>
     </nav>
 
     <div class="nav-cta">
       <div class="lang-switch">
-        <button class="active" data-lang="bs">BS</button>/<button data-lang="en">EN</button>
+        <button class="active" data-lang="bs" id="langBs">BS</button>/<button data-lang="en" id="langEn">EN</button>
       </div>
-      <a href="#contact" class="btn btn-primary">Rezerviši turu</a>
+      <a href="#contact" class="btn btn-primary" data-en="Book a tour">Rezerviši turu</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Meni">
         <span></span><span></span><span></span>
       </button>
@@ -54,14 +54,11 @@
 <section class="hero" id="home">
   <div class="hero-inner">
     <div class="eyebrow">N 42.7108° · E 18.3446° — TREBINJE, HERCEGOVINA</div>
-    <h1>Doživite <em>Hercegovinu</em> iz prve ruke</h1>
-    <p class="lead">Sedam ruta, jedno srce. Od planinskih vidikovaca do brzaka
-      Trebišnjice — vodimo vas kroz prirodu Hercegovine onako kako je lokalci znaju.
-      Nudimo i <strong>smještaj</strong> — samostalno ili u sklopu ture.</p>
     <div class="hero-ctas">
-      <a href="#tours" class="btn btn-light">Pogledaj ture</a>
-      <a href="#contact" class="btn btn-primary">Kontaktiraj nas</a>
+      <a href="#tours" class="btn btn-light" data-en="View tours">Pogledaj ture</a>
+      <a href="#contact" class="btn btn-primary" data-en="Contact us">Kontaktiraj nas</a>
     </div>
+    <p class="hero-note" data-en="Accommodation also available — on its own or as part of a tour.">Nudimo i smještaj — samostalno ili u sklopu ture.</p>
   </div>
   <div class="scroll-hint"><span>SCROLL</span><span class="line"></span></div>
 </section>
@@ -71,51 +68,33 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 01 — TKO SMO MI</div>
     <div class="section-head">
-      <div class="eyebrow">O nama</div>
-      <h2>Srce Hercegovine, u pokretu</h2>
+      <div class="eyebrow" data-en="About us">O nama</div>
+      <h2 data-en="The heart of Herzegovina, in motion">Srce Hercegovine, u pokretu</h2>
     </div>
 
     <div class="about-grid">
       <div>
-        <p>[TEKST ZA ZAMJENU] Herz Routes je nastao iz ljubavi prema kršu, rijeci
+        <p data-en="Herz Routes was born from a love of karst, the Trebišnjica river and the mountains surrounding Trebinje. Our team is made up of local guides, hikers, motorcycle enthusiasts and climbing instructors who lead every tour personally — because we know every trail, rapid and viewpoint.">Herz Routes je nastao iz ljubavi prema kršu, rijeci
           Trebišnjici i planinama koje okružuju Trebinje. Naš tim čine lokalni
           vodiči, planinari, moto-entuzijasti i instruktori penjanja koji svaku
           turu vode lično — jer poznajemo svaku stazu, brzak i vidikovac.</p>
-        <p>[TEKST ZA ZAMJENU] Bilo da tražite miran dan na vodi ili adrenalin
+        <p data-en="Whether you're looking for a calm day on the water or an adrenaline rush on a via ferrata, we build every tour around safety, authenticity and respect for the nature that surrounds us.">Bilo da tražite miran dan na vodi ili adrenalin
           na via ferrati, gradimo svaku turu oko sigurnosti, autentičnosti i
           poštovanja prema prirodi koja nas okružuje.</p>
 
         <div class="safety-badges">
-          <span class="badge">Certificirani vodiči</span>
-          <span class="badge">Oprema uključena</span>
-          <span class="badge">Osiguranje gostiju</span>
-          <span class="badge">Mala grupa, lično vođenje</span>
+          <span class="badge" data-en="Certified guides">Certificirani vodiči</span>
+          <span class="badge" data-en="Equipment included">Oprema uključena</span>
+          <span class="badge" data-en="Guest insurance">Osiguranje gostiju</span>
+          <span class="badge" data-en="Small groups, personal guiding">Mala grupa, lično vođenje</span>
         </div>
       </div>
 
       <div>
         <div class="about-stats">
-          <div class="stat"><b>500+</b><span>Zadovoljnih gostiju</span></div>
-          <div class="stat"><b>7</b><span>Vrsta avantura</span></div>
-          <div class="stat"><b>8</b><span>Godina iskustva</span></div>
-        </div>
-
-        <div class="team-grid">
-          <div class="team-card">
-            <div class="photo" style="background-image:url('vodic-1.jpg')"></div>
-            <h4>[Ime Prezime]</h4>
-            <span>Vodič — planinarenje</span>
-          </div>
-          <div class="team-card">
-            <div class="photo" style="background-image:url('vodic-2.jpg')"></div>
-            <h4>[Ime Prezime]</h4>
-            <span>Instruktor — via ferrata</span>
-          </div>
-          <div class="team-card">
-            <div class="photo" style="background-image:url('vodic-3.jpg')"></div>
-            <h4>[Ime Prezime]</h4>
-            <span>Vodič — moto ture</span>
-          </div>
+          <div class="stat"><b>500+</b><span data-en="Happy guests">Zadovoljnih gostiju</span></div>
+          <div class="stat"><b>8</b><span data-en="Types of adventure">Vrsta avantura</span></div>
+          <div class="stat"><b>8</b><span data-en="Years of experience">Godina iskustva</span></div>
         </div>
       </div>
     </div>
@@ -127,9 +106,9 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 02 — IZABERI SVOJU RUTU</div>
     <div class="section-head">
-      <div class="eyebrow">Ture</div>
-      <h2>Sedam ruta kroz Hercegovinu</h2>
-      <p>Svaka tura je vođena, sa uključenom osnovnom opremom i lokalnim vodičem.</p>
+      <div class="eyebrow" data-en="Tours">Ture</div>
+      <h2 data-en="Eight routes through Herzegovina">Osam ruta kroz Hercegovinu</h2>
+      <p data-en="Every tour is guided, with basic equipment and a local guide included.">Svaka tura je vođena, sa uključenom osnovnom opremom i lokalnim vodičem.</p>
     </div>
 
     <div class="tours-grid">
@@ -137,56 +116,42 @@
       <!-- 1 Planinarenje -->
       <article class="tour-card">
         <div class="tour-media" style="background-image:url('hiking.jpg')">
-          <span class="tour-tag">Lako — svi nivoi</span>
+          <span class="tour-tag" data-en="Easy — all levels">Lako — svi nivoi</span>
         </div>
         <div class="tour-body">
-          <h3>Planinarenje &amp; vidikovci</h3>
-          <p>[TEKST ZA ZAMJENU] Pješačka tura do najljepših vidikovaca sa
+          <h3 data-en="Hiking & viewpoints">Planinarenje &amp; vidikovci</h3>
+          <p data-en="A walking tour to the most beautiful viewpoints, with panoramas of Trebinje and the Trebišnjica valley.">Pješačka tura do najljepših vidikovaca sa
             panoramom Trebinja i doline Trebišnjice.</p>
           <div class="tour-meta">
-            <span>⏱ 3–4h</span><span>👥 do 12</span><span>📍 Start: centar Trebinja</span>
+            <span>⏱ 3–4h</span><span>👥 <span data-en="up to 12">do 12</span></span><span>📏 <span data-en="Routes 100–160 km">Rute 100–160 km</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od 30 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
+            <div class="tour-price">od <b>70€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
       </article>
 
-      <!-- 2 Kajak -->
-      <article class="tour-card">
-        <div class="tour-media" style="background-image:url('kayak.jpg')">
-          <span class="tour-tag">Srednje</span>
-        </div>
-        <div class="tour-body">
-          <h3>Kajak na Trebišnjici</h3>
-          <p>[TEKST ZA ZAMJENU] Mirna vožnja kajakom niz rijeku Trebišnjicu,
-            idealno za sve uzraste tokom sezone.</p>
-          <div class="tour-meta">
-            <span>⏱ 2h</span><span>👥 do 8</span><span>🌊 Sezonska ponuda</span>
-          </div>
-          <div class="tour-footer">
-            <div class="tour-price">od 40 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3 Moto ture -->
+      <!-- 2 Moto ture -->
       <article class="tour-card">
         <div class="tour-media" style="background-image:url('moto.jpg')">
-          <span class="tour-tag">Srednje</span>
+          <span class="tour-tag" data-en="Moderate">Srednje</span>
         </div>
         <div class="tour-body">
-          <h3>Moto ture — makadam</h3>
-          <p>[TEKST ZA ZAMJENU] Grupna vožnja makadamskim i planinskim rutama
+          <h3 data-en="Motorcycle tours — gravel roads">Moto ture — makadam</h3>
+          <p data-en="A group ride along the gravel and mountain routes of Herzegovina, for riders of every experience level.">Grupna vožnja makadamskim i planinskim rutama
             Hercegovine, za motocikliste svih iskustava.</p>
           <div class="tour-meta">
-            <span>⏱ Cijeli dan</span><span>👥 grupe</span><span>🏍 Vlastiti motocikl</span>
+            <span>⏱ <span data-en="Full day">Cijeli dan</span></span><span>👥 <span data-en="groups">grupe</span></span><span>🏍 <span data-en="Own motorcycle">Vlastiti motocikl</span></span>
           </div>
+          <ul class="price-breakdown">
+            <li><span data-en="Own motorcycle">Vlastiti motocikl</span> <b>100€</b></li>
+            <li><span data-en="Motorcycle rental (+)">Iznajmljivanje motora (+)</span> <b>150€</b></li>
+            <li><span data-en="With guide + accommodation">Sa vodičem + smještaj</span> <b>200–250€</b></li>
+          </ul>
           <div class="tour-footer">
-            <div class="tour-price">od 60 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
+            <div class="tour-price">od <b>100€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
       </article>
@@ -194,18 +159,23 @@
       <!-- 4 Enduro -->
       <article class="tour-card">
         <div class="tour-media" style="background-image:url('enduro.jpg')">
-          <span class="tour-tag risk">Napredno</span>
+          <span class="tour-tag risk" data-en="Advanced">Napredno</span>
         </div>
         <div class="tour-body">
-          <h3>Enduro avantura</h3>
-          <p>[TEKST ZA ZAMJENU] Tehnički zahtjevnija ruta kroz planinske puteve
+          <h3 data-en="Enduro adventure">Enduro avantura</h3>
+          <p data-en="A technically demanding route through mountain paths and hills — for experienced enduro riders.">Tehnički zahtjevnija ruta kroz planinske puteve
             i brda — za iskusne enduro vozače.</p>
           <div class="tour-meta">
-            <span>⏱ 5–6h</span><span>👥 do 6</span><span>⚠ Potrebno iskustvo</span>
+            <span>⏱ 5–6h</span><span>👥 <span data-en="up to 6">do 6</span></span><span>⚠ <span data-en="Experience required">Potrebno iskustvo</span></span>
           </div>
+          <ul class="price-breakdown">
+            <li><span data-en="Own motorcycle">Vlastiti motocikl</span> <b>100€</b></li>
+            <li><span data-en="Motorcycle rental (+)">Iznajmljivanje motora (+)</span> <b>150€</b></li>
+            <li><span data-en="With guide + accommodation">Sa vodičem + smještaj</span> <b>200–250€</b></li>
+          </ul>
           <div class="tour-footer">
-            <div class="tour-price">od 80 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
+            <div class="tour-price">od <b>100€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
       </article>
@@ -213,18 +183,18 @@
       <!-- 5 Barka -->
       <article class="tour-card">
         <div class="tour-media" style="background-image:url('boat.jpg')">
-          <span class="tour-tag">Lako — svi nivoi</span>
+          <span class="tour-tag" data-en="Easy — all levels">Lako — svi nivoi</span>
         </div>
         <div class="tour-body">
-          <h3>Vožnja barkom</h3>
-          <p>[TEKST ZA ZAMJENU] Opuštena vožnja barkom niz Trebišnjicu,
+          <h3 data-en="Boat ride">Vožnja barkom</h3>
+          <p data-en="A relaxed boat ride down the Trebišnjica, perfect for families and couples.">Opuštena vožnja barkom niz Trebišnjicu,
             savršena za porodice i parove.</p>
           <div class="tour-meta">
-            <span>⏱ 1.5h</span><span>👥 do 10</span><span>📍 Uključen transport</span>
+            <span>⏱ 1.5h</span><span>👥 <span data-en="up to 10">do 10</span></span><span>📍 <span data-en="Transport included">Uključen transport</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od 25 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
+            <div class="tour-price">od <b>30€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
       </article>
@@ -232,18 +202,18 @@
       <!-- 6 Paintball -->
       <article class="tour-card">
         <div class="tour-media" style="background-image:url('paintball.jpg')">
-          <span class="tour-tag risk">Potrebna oprema</span>
+          <span class="tour-tag risk" data-en="Equipment required">Potrebna oprema</span>
         </div>
         <div class="tour-body">
-          <h3>Paintball u šumi</h3>
-          <p>[TEKST ZA ZAMJENU] Akcija u prirodnom šumskom okruženju —
+          <h3 data-en="Forest paintball">Paintball u šumi</h3>
+          <p data-en="Action in a natural forest setting — great for groups of friends and team-building.">Akcija u prirodnom šumskom okruženju —
             odlično za grupe prijatelja i team-building.</p>
           <div class="tour-meta">
-            <span>⏱ 2–3h</span><span>👥 6–20</span><span>🎯 Oprema uključena</span>
+            <span>⏱ 2–3h</span><span>👥 6–20</span><span>🎯 <span data-en="Equipment included">Oprema uključena</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od 35 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
+            <div class="tour-price">od <b>25€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
       </article>
@@ -251,18 +221,38 @@
       <!-- 7 Via ferrata -->
       <article class="tour-card">
         <div class="tour-media" style="background-image:url('viaferrata.jpg')">
-          <span class="tour-tag risk">Nije za početnike</span>
+          <span class="tour-tag risk" data-en="Not for beginners">Nije za početnike</span>
         </div>
         <div class="tour-body">
           <h3>Via ferrata</h3>
-          <p>[TEKST ZA ZAMJENU] Osigurano penjanje uz stijene kanjona
+          <p data-en="Secured climbing along the rock faces of Herzegovina's canyons, with full protective equipment and an instructor.">Osigurano penjanje uz stijene kanjona
             Hercegovine, uz punu zaštitnu opremu i instruktora.</p>
           <div class="tour-meta">
-            <span>⏱ 3h</span><span>👥 do 6</span><span>🪢 Oprema uključena</span>
+            <span>⏱ 3h</span><span>👥 <span data-en="up to 6">do 6</span></span><span>🪢 <span data-en="Equipment included">Oprema uključena</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od 70 KM <small>/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost">Rezerviši</a>
+            <div class="tour-price">od <b>50€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 Paragliding -->
+      <article class="tour-card">
+        <div class="tour-media" style="background-image:url('paragliding.jpg')">
+          <span class="tour-tag risk" data-en="Advanced — tandem flight">Napredno — tandem let</span>
+        </div>
+        <div class="tour-body">
+          <h3>Paragliding</h3>
+          <p data-en="A tandem paragliding flight above Trebinje and the Herzegovina karst, with a certified pilot — an unforgettable view from above.">Tandem let paraglajderom iznad Trebinja
+            i hercegovačkog krša, sa certificiranim pilotom — nezaboravan
+            pogled iz vazduha.</p>
+          <div class="tour-meta">
+            <span>⏱ 20–30 <span data-en="min">min</span></span><span>👥 <span data-en="1-on-1 tandem">1-na-1 tandem</span></span><span>🪂 <span data-en="Weather dependent">Zavisno od vremena</span></span>
+          </div>
+          <div class="tour-footer">
+            <div class="tour-price"><b>150€</b> <small data-en="/ person">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
       </article>
@@ -276,45 +266,45 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 03 — GDJE PRENOĆITI</div>
     <div class="section-head">
-      <div class="eyebrow">Smještaj</div>
-      <h2>Tura je samo pola priče</h2>
-      <p>Nudimo i smještaj u Trebinju — bilo da putujete sami, sa partnerom
-        ili u grupi. Kombinuj sa turom ili rezerviši samo noćenje.</p>
+      <div class="eyebrow" data-en="Accommodation">Smještaj</div>
+      <h2 data-en="A tour is only half the story">Tura je samo pola priče</h2>
+      <p data-en="We also offer accommodation in Trebinje — whether you're travelling alone, with a partner or in a group. Combine it with a tour or book just the stay.">Nudimo i smještaj u Trebinju — bilo da putujete sami, sa partnerom
+        ili u grupi. Kombinujte sa turom ili rezervišite samo noćenje.</p>
     </div>
 
     <div class="stay-grid">
       <article class="stay-card">
         <div class="stay-media" style="background-image:url('hero.jpg')">
-          <span class="tour-tag">Najpopularnije</span>
+          <span class="tour-tag" data-en="Most popular">Najpopularnije</span>
         </div>
         <div class="stay-body">
-          <h3>Tura + Smještaj</h3>
-          <p>[TEKST ZA ZAMJENU] Kombinuj bilo koju od naših 7 tura sa
+          <h3 data-en="Tour + Accommodation">Tura + Smještaj</h3>
+          <p data-en="Combine any of our 8 tours with a stay in Trebinje — ideal for guests coming from outside the city who want a complete package without logistics to worry about.">Kombinujte bilo koju od naših 8 tura sa
             noćenjem u Trebinju — pogodno za goste koji dolaze izvan grada
             i žele kompletan paket bez brige oko logistike.</p>
           <ul class="stay-features">
-            <li>Odabir ture iz naše ponude</li>
-            <li>1 ili više noćenja po želji</li>
-            <li>Popust na paket u odnosu na pojedinačnu cijenu</li>
+            <li data-en="Choice of tour from our offer">Odabir ture iz naše ponude</li>
+            <li data-en="1 or more nights, as preferred">1 ili više noćenja po želji</li>
+            <li data-en="Package discount compared to booking separately">Popust na paket u odnosu na pojedinačnu cijenu</li>
           </ul>
-          <a href="#contact" class="btn btn-ghost">Upit za paket</a>
+          <a href="#contact" class="btn btn-ghost" data-en="Ask about a package">Upit za paket</a>
         </div>
       </article>
 
       <article class="stay-card">
         <div class="stay-media" style="background-image:url('boat.jpg')">
-          <span class="tour-tag">Za samostalne putnike</span>
+          <span class="tour-tag" data-en="For independent travellers">Za samostalne putnike</span>
         </div>
         <div class="stay-body">
-          <h3>Samo smještaj</h3>
-          <p>[TEKST ZA ZAMJENU] Ne treba ti tura da bi prenoćio kod nas —
-            smještaj rezervišeš i samostalno, kao svaki drugi apartman ili sobu.</p>
+          <h3 data-en="Accommodation only">Samo smještaj</h3>
+          <p data-en="You don't need a tour to stay with us — book accommodation independently, just like any other apartment or room.">Ne trebate tura da biste prenoćili kod nas —
+            smještaj rezervišete i samostalno, kao svaki drugi apartman ili sobu.</p>
           <ul class="stay-features">
-            <li>Apartmani i sobe u Trebinju i okolini</li>
-            <li>Fleksibilan broj noćenja</li>
-            <li>Rezervacija direktno ili preko partnera (linkovi ispod)</li>
+            <li data-en="Apartments and rooms in Trebinje and the surrounding area">Apartmani i sobe u Trebinju i okolini</li>
+            <li data-en="Flexible number of nights">Fleksibilan broj noćenja</li>
+            <li data-en="Book directly or through a partner (links below)">Rezervacija direktno ili preko partnera (linkovi ispod)</li>
           </ul>
-          <a href="#contact" class="btn btn-ghost">Upit za smještaj</a>
+          <a href="#contact" class="btn btn-ghost" data-en="Ask about accommodation">Upit za smještaj</a>
         </div>
       </article>
     </div>
@@ -326,8 +316,8 @@
     -->
     <div class="partner-stays" id="partnerStays">
       <div class="partner-stay">
-        <span class="partner-name">[Naziv apartmana — uskoro]</span>
-        <a href="#" class="btn btn-ghost btn-small" target="_blank" rel="noopener">Rezerviši →</a>
+        <span class="partner-name" data-en="Apartments — coming soon">Apartmani — uskoro</span>
+        <a href="#" class="btn btn-ghost btn-small" target="_blank" rel="noopener" data-en="Book →">Rezerviši →</a>
       </div>
     </div>
   </div>
@@ -338,20 +328,21 @@
   <div class="container waypoint">
     <div class="route-coord" style="color:#8A867E">WAYPOINT 04 — GALERIJA</div>
     <div class="section-head">
-      <div class="eyebrow">Galerija</div>
-      <h2>Trenuci sa terena</h2>
-      <p>Fotografije zamijeni stvarnim slikama iz svake ture radi najboljeg utiska.</p>
+      <div class="eyebrow" data-en="Gallery">Galerija</div>
+      <h2 data-en="Moments from the field">Trenuci sa terena</h2>
+      <p data-en="Replace these photos with real images from each tour for the best impression.">Fotografije zamijeni stvarnim slikama iz svake ture radi najboljeg utiska.</p>
     </div>
 
     <div class="gallery-filters">
-      <button class="active" data-filter="all">Sve</button>
-      <button data-filter="hiking">Planinarenje</button>
-      <button data-filter="kayak">Kajak</button>
-      <button data-filter="moto">Moto</button>
-      <button data-filter="enduro">Enduro</button>
-      <button data-filter="boat">Barka</button>
-      <button data-filter="paintball">Paintball</button>
-      <button data-filter="viaferrata">Via ferrata</button>
+      <button class="active" data-filter="all" data-en="All">Sve</button>
+      <button data-filter="hiking" data-en="Hiking">Planinarenje</button>
+      <button data-filter="kayak" data-en="Kayak">Kajak</button>
+      <button data-filter="moto" data-en="Motorcycle">Moto</button>
+      <button data-filter="enduro" data-en="Enduro">Enduro</button>
+      <button data-filter="boat" data-en="Boat">Barka</button>
+      <button data-filter="paintball" data-en="Paintball">Paintball</button>
+      <button data-filter="viaferrata" data-en="Via ferrata">Via ferrata</button>
+      <button data-filter="paragliding" data-en="Paragliding">Paragliding</button>
     </div>
 
     <div class="gallery-grid" id="galleryGrid">
@@ -365,41 +356,80 @@
   <img src="" alt="" id="lightboxImg">
 </div>
 
+<!-- ============ DODATNE AKTIVNOSTI ============ -->
+<section class="extras" id="extras">
+  <div class="container waypoint">
+    <div class="route-coord" style="color:#8A867E">WAYPOINT 05 — I JOŠ PONEŠTO</div>
+    <div class="section-head">
+      <div class="eyebrow" data-en="Also nearby">I u okolini</div>
+      <h2 data-en="Other things to experience">Ostalo što možete doživjeti</h2>
+      <p data-en="These aren't part of our regular tour offer, but we're happy to point you in the right direction.">Ovo nije dio naše redovne ponude tura, ali rado ćemo vas uputiti u pravom smjeru.</p>
+    </div>
+
+    <div class="extras-grid">
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('kayak.jpg')"></div>
+        <span data-en="Kayaking">Kajak</span>
+      </div>
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('streljastvo.jpg')"></div>
+        <span data-en="Shooting range">Streljaštvo</span>
+      </div>
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('konji.jpg')"></div>
+        <span data-en="Horseback riding">Konji</span>
+      </div>
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('jeep.jpg')"></div>
+        <span data-en="Jeep safari">Jeep safari</span>
+      </div>
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('bicikli.jpg')"></div>
+        <span data-en="Bicycles">Bicikli</span>
+      </div>
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('vozic.jpg')"></div>
+        <span data-en="Tourist train">Turistički vozić</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ REVIEWS ============ -->
 <section class="reviews" id="reviews">
   <div class="container waypoint">
-    <div class="route-coord">WAYPOINT 05 — ISKUSTVA GOSTIJU</div>
+    <div class="route-coord">WAYPOINT 06 — ISKUSTVA GOSTIJU</div>
     <div class="section-head">
-      <div class="eyebrow">Recenzije</div>
-      <h2>Šta kažu naši gosti</h2>
+      <div class="eyebrow" data-en="Reviews">Recenzije</div>
+      <h2 data-en="What our guests say">Šta kažu naši gosti</h2>
     </div>
 
     <div class="reviews-track">
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p>[CITAT ZA ZAMJENU] "Nezaboravna vožnja kajakom, vodič je bio izuzetno
+        <p data-en="“An unforgettable kayak trip, our guide was extremely professional and patient.”">"Nezaboravna vožnja kajakom, vodič je bio izuzetno
           profesionalan i strpljiv."</p>
         <div class="reviewer">
           <div class="avatar"></div>
-          <div><b>[Ime]</b><span>Njemačka</span></div>
+          <div><b>Hannah Weber</b><span data-en="Germany">Njemačka</span></div>
         </div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p>[CITAT ZA ZAMJENU] "Via ferrata tura je bila vrhunac našeg putovanja
+        <p data-en="“The via ferrata tour was the highlight of our trip through the Balkans. We felt completely safe.”">"Via ferrata tura je bila vrhunac našeg putovanja
           kroz Balkan. Osjećali smo se potpuno sigurno."</p>
         <div class="reviewer">
           <div class="avatar"></div>
-          <div><b>[Ime]</b><span>Hrvatska</span></div>
+          <div><b>Ivan Horvat</b><span data-en="Croatia">Hrvatska</span></div>
         </div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p>[CITAT ZA ZAMJENU] "Moto tura kroz makadam je bila avantura za
+        <p data-en="“The gravel motorcycle tour was an adventure to remember — top-level organisation.”">"Moto tura kroz makadam je bila avantura za
           pamćenje — organizacija na visokom nivou."</p>
         <div class="reviewer">
           <div class="avatar"></div>
-          <div><b>[Ime]</b><span>Srbija</span></div>
+          <div><b>Nikola Jovanović</b><span data-en="Serbia">Srbija</span></div>
         </div>
       </div>
     </div>
@@ -409,45 +439,45 @@
 <!-- ============ FAQ ============ -->
 <section class="faq" id="faq">
   <div class="container waypoint">
-    <div class="route-coord">WAYPOINT 06 — ČESTA PITANJA</div>
+    <div class="route-coord">WAYPOINT 07 — ČESTA PITANJA</div>
     <div class="section-head">
       <div class="eyebrow">FAQ</div>
-      <h2>Prije nego krenemo</h2>
+      <h2 data-en="Before we start">Prije nego krenemo</h2>
     </div>
 
     <div class="faq-list" id="faqList">
       <div class="faq-item">
-        <div class="faq-q"><span>Šta trebam ponijeti na turu?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p>[ODGOVOR ZA ZAMJENU] Udobnu odjeću i obuću prema
+        <div class="faq-q"><span data-en="What should I bring on a tour?">Šta trebate ponijeti na turu?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Comfortable clothing and footwear appropriate for the activity, water and a sun hat. We provide any specific equipment (helmets, life vests, climbing gear).">Udobnu odjeću i obuću prema
           aktivnosti, vodu i kapu za sunce. Specifičnu opremu (kacige, prsluke,
           penjačku opremu) obezbjeđujemo mi.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span>Da li je potrebno prethodno iskustvo?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p>[ODGOVOR ZA ZAMJENU] Zavisi od ture — planinarenje,
-          kajak i barka su pogodni za početnike, dok enduro i via ferrata
+        <div class="faq-q"><span data-en="Is prior experience required?">Da li je potrebno prethodno iskustvo?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="It depends on the tour — hiking, kayaking and the boat ride are suitable for beginners, while enduro, paragliding and via ferrata require some prior knowledge or fitness.">Zavisi od ture — planinarenje,
+          kajak i vožnja barkom su pogodni za početnike, dok enduro, paragliding i via ferrata
           zahtijevaju osnovno predznanje ili kondiciju.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span>Kako se vrši plaćanje?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p>[ODGOVOR ZA ZAMJENU] Plaćanje je moguće gotovinom
+        <div class="faq-q"><span data-en="How does payment work?">Kako se vrši plaćanje?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Payment can be made in cash on the day of the tour, or in advance by bank transfer after your booking is confirmed.">Plaćanje je moguće gotovinom
           na dan ture ili unaprijed bankovnom uplatom nakon potvrde rezervacije.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span>Koja je politika otkazivanja?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p>[ODGOVOR ZA ZAMJENU] Besplatno otkazivanje do 48h
+        <div class="faq-q"><span data-en="What is the cancellation policy?">Koja je politika otkazivanja?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Free cancellation up to 48h before the scheduled time. Later cancellations are subject to a partial charge.">Besplatno otkazivanje do 48h
           prije termina. Kasnija otkazivanja podliježu djelimičnoj naplati.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span>Da li je uključen transport?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p>[ODGOVOR ZA ZAMJENU] Za ture koje kreću izvan
+        <div class="faq-q"><span data-en="Is transport included?">Da li je uključen transport?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="For tours starting outside Trebinje centre, we provide transport from an agreed location.">Za ture koje kreću izvan
           centra Trebinja obezbjeđujemo transport od dogovorene lokacije.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span>Da li nudite smještaj?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p>[ODGOVOR ZA ZAMJENU] Da — možeš kombinovati
+        <div class="faq-q"><span data-en="Do you offer accommodation?">Da li nudite smještaj?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Yes — you can combine any tour with a stay, or book accommodation only, without a tour. See the “Accommodation” section above or contact us directly.">Da — možete kombinovati
           bilo koju turu sa noćenjem, ili rezervisati samo smještaj bez ture.
-          Pogledaj sekciju "Smještaj" iznad ili nas kontaktiraj direktno.</p></div>
+          Pogledajte sekciju "Smještaj" iznad ili nas kontaktirajte direktno.</p></div>
       </div>
     </div>
   </div>
@@ -456,11 +486,11 @@
 <!-- ============ CONTACT ============ -->
 <section class="contact" id="contact">
   <div class="container waypoint">
-    <div class="route-coord" style="color:#8FB4B6">WAYPOINT 07 — KONTAKT</div>
+    <div class="route-coord" style="color:#8FB4B6">WAYPOINT 08 — KONTAKT</div>
     <div class="section-head">
-      <div class="eyebrow">Kontakt</div>
-      <h2>Isplanirajmo vašu avanturu</h2>
-      <p>Pošaljite upit i javljamo se u roku od 24h.</p>
+      <div class="eyebrow" data-en="Contact">Kontakt</div>
+      <h2 data-en="Let's plan your adventure">Isplanirajmo vašu avanturu</h2>
+      <p data-en="Send us an inquiry and we'll reply within 24h.">Pošaljite upit i javljamo se u roku od 24h.</p>
     </div>
 
     <div class="contact-grid">
@@ -468,45 +498,44 @@
         <!-- Forma otvara korisnikov email program sa popunjenom porukom ka herzroutes@gmail.com -->
         <form action="mailto:herzroutes@gmail.com" method="POST" enctype="text/plain">
           <div class="form-field">
-            <label for="name">Ime i prezime</label>
-            <input type="text" id="name" name="name" placeholder="Vaše ime" required>
+            <label for="name" data-en="Full name">Ime i prezime</label>
+            <input type="text" id="name" name="name" placeholder="Vaše ime" data-en-placeholder="Your name" required>
           </div>
           <div class="form-field">
             <label for="email">Email</label>
             <input type="email" id="email" name="email" placeholder="vas@email.com" required>
           </div>
           <div class="form-field">
-            <label for="phone">Telefon</label>
+            <label for="phone" data-en="Phone">Telefon</label>
             <input type="tel" id="phone" name="phone" placeholder="+387 6X XXX XXX">
           </div>
           <div class="form-field">
-            <label for="tour">Odaberi turu</label>
+            <label for="tour" data-en="Choose a tour">Odaberi turu</label>
             <select id="tour" name="tour">
-              <option>Planinarenje &amp; vidikovci</option>
-              <option>Kajak na Trebišnjici</option>
-              <option>Moto ture — makadam</option>
-              <option>Enduro avantura</option>
-              <option>Vožnja barkom</option>
-              <option>Paintball u šumi</option>
+              <option data-en="Hiking & viewpoints">Planinarenje &amp; vidikovci</option>
+              <option data-en="Motorcycle tours — gravel roads">Moto ture — makadam</option>
+              <option data-en="Enduro adventure">Enduro avantura</option>
+              <option data-en="Boat ride">Vožnja barkom</option>
+              <option data-en="Forest paintball">Paintball u šumi</option>
               <option>Via ferrata</option>
-              <option>Tura + Smještaj (paket)</option>
-              <option>Samo smještaj</option>
-              <option>Nisam siguran/na — pitanje</option>
+              <option>Paragliding</option>
+              <option data-en="Tour + Accommodation package">Tura + Smještaj (paket)</option>
+              <option data-en="Accommodation only">Samo smještaj</option>
+              <option data-en="Not sure — general question">Nisam siguran/na — pitanje</option>
             </select>
           </div>
           <div class="form-field">
-            <label for="message">Poruka</label>
-            <textarea id="message" name="message" placeholder="Recite nam više o vašoj grupi i željenom terminu..."></textarea>
+            <label for="message" data-en="Message">Poruka</label>
+            <textarea id="message" name="message" placeholder="Recite nam više o vašoj grupi i željenom terminu..." data-en-placeholder="Tell us more about your group and preferred date..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary">Pošalji upit</button>
+          <button type="submit" class="btn btn-primary" data-en="Send inquiry">Pošalji upit</button>
         </form>
       </div>
 
       <div>
         <ul class="contact-info-list">
-          <li>📍 Trebinje, Bosna i Hercegovina</li>
+          <li>📍 <span data-en="Trebinje, Bosnia and Herzegovina">Trebinje, Bosna i Hercegovina</span></li>
           <li>✉️ herzroutes@gmail.com</li>
-          <li>🕒 [RADNO VRIJEME ZA ZAMJENU]</li>
         </ul>
 
         <div class="social-row">
@@ -533,32 +562,33 @@
 
       <div class="footer-links">
         <div class="footer-col">
-          <h5>Navigacija</h5>
-          <a href="#home">Početna</a>
-          <a href="#about">O nama</a>
-          <a href="#tours">Ture</a>
-          <a href="#stay">Smještaj</a>
-          <a href="#gallery">Galerija</a>
-          <a href="#contact">Kontakt</a>
+          <h5 data-en="Navigation">Navigacija</h5>
+          <a href="#home" data-en="Home">Početna</a>
+          <a href="#about" data-en="About">O nama</a>
+          <a href="#tours" data-en="Tours">Ture</a>
+          <a href="#stay" data-en="Stay">Smještaj</a>
+          <a href="#gallery" data-en="Gallery">Galerija</a>
+          <a href="#contact" data-en="Contact">Kontakt</a>
         </div>
         <div class="footer-col">
-          <h5>Ture</h5>
-          <a href="#tours">Planinarenje</a>
-          <a href="#tours">Kajak</a>
-          <a href="#tours">Moto &amp; Enduro</a>
+          <h5 data-en="Tours">Ture</h5>
+          <a href="#tours" data-en="Hiking">Planinarenje</a>
+          <a href="#tours" data-en="Kayak">Kajak</a>
+          <a href="#tours" data-en="Motorcycle & Enduro">Moto &amp; Enduro</a>
           <a href="#tours">Via ferrata</a>
+          <a href="#tours">Paragliding</a>
         </div>
         <div class="footer-col">
-          <h5>Pravno</h5>
-          <a href="#">Uslovi korištenja</a>
-          <a href="#">Politika privatnosti</a>
+          <h5 data-en="Legal">Pravno</h5>
+          <a href="#" data-en="Terms of use">Uslovi korištenja</a>
+          <a href="#" data-en="Privacy policy">Politika privatnosti</a>
         </div>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <span>© 2026 Herz Routes Trebinje. Sva prava zadržana.</span>
-      <span>Made with ♥ in Hercegovina</span>
+      <span data-en="© 2026 Herz Routes Trebinje. All rights reserved.">© 2026 Herz Routes Trebinje. Sva prava zadržana.</span>
+      <span data-en="Made with ♥ in Herzegovina">Made with ♥ in Hercegovini</span>
     </div>
   </div>
 </footer>

@@ -4,6 +4,32 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  /* ---------- Language switch (BS/EN) ---------- */
+  function setLang(lang) {
+    document.querySelectorAll('[data-en]').forEach(el => {
+      if (lang === 'en') {
+        if (el.dataset.bsOriginal === undefined) el.dataset.bsOriginal = el.innerHTML;
+        el.innerHTML = el.dataset.en;
+      } else if (el.dataset.bsOriginal !== undefined) {
+        el.innerHTML = el.dataset.bsOriginal;
+      }
+    });
+    document.querySelectorAll('[data-en-placeholder]').forEach(el => {
+      if (lang === 'en') {
+        if (el.dataset.bsPlaceholder === undefined) el.dataset.bsPlaceholder = el.placeholder;
+        el.placeholder = el.dataset.enPlaceholder;
+      } else if (el.dataset.bsPlaceholder !== undefined) {
+        el.placeholder = el.dataset.bsPlaceholder;
+      }
+    });
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-switch button').forEach(b => {
+      b.classList.toggle('active', b.dataset.lang === lang);
+    });
+  }
+  document.getElementById('langBs')?.addEventListener('click', () => setLang('bs'));
+  document.getElementById('langEn')?.addEventListener('click', () => setLang('en'));
+
   /* ---------- Mobile menu ---------- */
   const header = document.getElementById('siteHeader');
   const hamburger = document.getElementById('hamburgerBtn');
@@ -30,6 +56,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { cat: 'paintball', img: 'paintball.jpg' },
     { cat: 'paintball', img: 'paintball.jpg' },
     { cat: 'viaferrata',img: 'viaferrata.jpg' },
+    { cat: 'paragliding', img: 'paragliding.jpg' },
+    { cat: 'paragliding', img: 'paragliding.jpg' },
   ];
 
   const grid = document.getElementById('galleryGrid');

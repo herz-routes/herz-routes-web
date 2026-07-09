@@ -194,6 +194,10 @@ h1,h2,h3,h4{
   margin: 18px 0 34px;
 }
 .hero-ctas{ display:flex; gap:16px; flex-wrap:wrap; }
+.hero-note{
+  margin-top:18px; font-family:var(--font-mono); font-size:0.85rem;
+  color:#EDEAE1; text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+}
 .scroll-hint{
   position:absolute; bottom:28px; left:50%; transform:translateX(-50%);
   font-family: var(--font-mono); font-size:0.7rem; color:#fff;
@@ -267,6 +271,28 @@ section{ padding: var(--section-pad) 0; }
 .tour-footer{ display:flex; align-items:center; justify-content:space-between; }
 .tour-price{ font-family:var(--font-mono); font-weight:600; }
 .tour-price small{ font-weight:400; color:var(--ink-soft); }
+.price-soon{ font-family:var(--font-mono); font-size:0.85rem; color:var(--steel); font-style:italic; }
+.price-breakdown{
+  list-style:none; margin:0 0 16px; padding:12px 14px;
+  background: var(--stone); border-radius:4px;
+  font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-soft);
+}
+.price-breakdown li{ display:flex; justify-content:space-between; padding:3px 0; }
+.price-breakdown li b{ color:var(--ink); }
+
+/* ---------- Dodatne aktivnosti ---------- */
+.extras{ background: var(--stone-dim); }
+.extras-grid{
+  display:grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap:18px;
+}
+.extra-item{ text-align:center; }
+.extra-media{
+  aspect-ratio:1; border-radius:6px; background-size:cover; background-position:center;
+  margin-bottom:10px; box-shadow: 0 6px 18px rgba(27,27,27,0.08);
+}
+.extra-item span{
+  font-family:var(--font-mono); font-size:0.8rem; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.03em;
+}
 
 /* ---------- Smještaj ---------- */
 .stay{ background: var(--stone-dim); }
