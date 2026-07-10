@@ -45,19 +45,21 @@ document.addEventListener('DOMContentLoaded', () => {
    * Dodaj/oduzmi stavke po potrebi — kartice se generišu automatski. */
   const galleryItems = [
     { cat: 'hiking',    img: 'hiking.jpg' },
-    { cat: 'hiking',    img: 'hiking.jpg' },
+    { cat: 'hiking',    img: 'hiking2.jpg' },
     { cat: 'kayak',     img: 'kayak.jpg' },
-    { cat: 'kayak',     img: 'kayak.jpg' },
+    { cat: 'kayak',     img: 'kayak2.jpg' },
     { cat: 'moto',      img: 'moto.jpg' },
-    { cat: 'moto',      img: 'moto.jpg' },
+    { cat: 'moto',      img: 'moto2.jpg' },
     { cat: 'enduro',    img: 'enduro.jpg' },
+    { cat: 'enduro',    img: 'enduro2.jpg' },
     { cat: 'boat',      img: 'boat.jpg' },
-    { cat: 'boat',      img: 'boat.jpg' },
+    { cat: 'boat',      img: 'boat2.jpg' },
     { cat: 'paintball', img: 'paintball.jpg' },
-    { cat: 'paintball', img: 'paintball.jpg' },
+    { cat: 'paintball', img: 'paintball2.jpg' },
     { cat: 'viaferrata',img: 'viaferrata.jpg' },
+    { cat: 'viaferrata',img: 'viaferrata2.jpg' },
     { cat: 'paragliding', img: 'paragliding.jpg' },
-    { cat: 'paragliding', img: 'paragliding.jpg' },
+    { cat: 'paragliding', img: 'paragliding2.jpg' },
   ];
 
   const grid = document.getElementById('galleryGrid');
