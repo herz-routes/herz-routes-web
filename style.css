@@ -178,6 +178,16 @@ h1,h2,h3,h4{
   background-image: radial-gradient(circle at 80% 20%, rgba(62,145,66,0.25), transparent 40%);
   pointer-events:none;
 }
+@media (max-width: 760px){
+  .hero{
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-color: var(--ink);
+    min-height: auto;
+    padding-top: 66vw; /* keeps image ratio visible before dark area starts */
+  }
+}
 .hero-inner{ padding: 0 24px 90px; max-width: var(--container); margin:0 auto; width:100%; }
 .hero .eyebrow{ color: #C9E6C7; margin-bottom: 18px; }
 .hero .eyebrow::before{ background:#fff; }
@@ -317,14 +327,21 @@ section{ padding: var(--section-pad) 0; }
 }
 .partner-stays{
   border-top:1px dashed var(--steel); padding-top:24px;
-  display:flex; flex-wrap:wrap; gap:14px;
+  display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:14px;
 }
 .partner-stay{
-  display:flex; align-items:center; gap:14px;
-  background:#fff; border:1px solid var(--stone-dim); border-radius:30px;
-  padding:8px 8px 8px 18px; font-family:var(--font-mono); font-size:0.82rem; color:var(--ink-soft);
+  display:flex; flex-direction:column; gap:4px;
+  background:#fff; border:1px solid var(--stone-dim); border-radius:8px;
+  padding:16px 18px;
 }
+.partner-name{ font-family:var(--font-body); font-weight:600; font-size:0.95rem; color:var(--ink); }
+.partner-name em{ font-style:normal; font-weight:400; font-size:0.78rem; color:var(--steel); }
+.partner-price{ font-family:var(--font-mono); font-size:0.78rem; color:var(--red); }
 .btn-small{ padding:8px 16px; font-size:0.72rem; }
+.price-disclaimer{
+  margin-top:16px; font-family:var(--font-mono); font-size:0.76rem;
+  color: var(--steel); font-style:italic;
+}
 
 /* ---------- Gallery ---------- */
 .gallery{ background: var(--ink); color:#fff; }
@@ -353,6 +370,22 @@ section{ padding: var(--section-pad) 0; }
 .gallery-lightbox img{ max-height:88vh; max-width:90vw; border-radius:4px; }
 .gallery-lightbox .close{
   position:absolute; top:24px; right:34px; color:#fff; font-size:2rem; cursor:pointer; background:none; border:none;
+}
+.lightbox-nav{
+  position:absolute; top:50%; transform:translateY(-50%);
+  width:52px; height:52px; border-radius:50%; border:none;
+  background:rgba(255,255,255,0.12); color:#fff; font-size:2rem; line-height:1;
+  cursor:pointer; align-items:center; justify-content:center;
+  transition: background .2s ease;
+  display:none;
+}
+.lightbox-nav:hover{ background:rgba(255,255,255,0.28); }
+.lightbox-nav.prev{ left:20px; }
+.lightbox-nav.next{ right:20px; }
+@media (max-width:600px){
+  .lightbox-nav{ width:42px; height:42px; font-size:1.5rem; }
+  .lightbox-nav.prev{ left:8px; }
+  .lightbox-nav.next{ right:8px; }
 }
 
 /* ---------- Reviews ---------- */
@@ -400,6 +433,15 @@ section{ padding: var(--section-pad) 0; }
   background:rgba(255,255,255,0.06); color:#fff; font-family:var(--font-body); font-size:0.95rem;
 }
 .form-field textarea{ resize:vertical; min-height:110px; }
+.form-field-checkbox{ margin-top:-6px; }
+.checkbox-label{
+  display:flex !important; align-items:center; gap:10px;
+  font-family:var(--font-body); font-size:0.92rem; text-transform:none;
+  letter-spacing:normal; color:#EDEAE1; cursor:pointer;
+}
+.checkbox-label input[type="checkbox"]{
+  width:18px; height:18px; accent-color: var(--red); cursor:pointer;
+}
 .form-field input::placeholder, .form-field textarea::placeholder{ color:#8FB4B6; }
 .contact-info-list{ margin-top:28px; display:flex; flex-direction:column; gap:16px; }
 .contact-info-list li{ font-family:var(--font-mono); font-size:0.9rem; display:flex; gap:12px; }

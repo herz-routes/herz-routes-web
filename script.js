@@ -30,6 +30,40 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('langBs')?.addEventListener('click', () => setLang('bs'));
   document.getElementById('langEn')?.addEventListener('click', () => setLang('en'));
 
+  /* ---------- Extras (Dodatne aktivnosti) — clickable browsing ---------- */
+  const extraMediaEls = Array.from(document.querySelectorAll('.extra-media'));
+  const extraImages = extraMediaEls.map(el => {
+    const m = el.style.backgroundImage.match(/url\(["']?(.*?)["']?\)/);
+    return m ? m[1] : '';
+  });
+  let extraIndex = 0;
+  extraMediaEls.forEach((el, i) => {
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', () => {
+      extraIndex = i;
+      openLightbox(extraImages[extraIndex]);
+      updateLightboxNavVisibility(true);
+    });
+  });
+
+  function showExtra(delta) {
+    extraIndex = (extraIndex + delta + extraImages.length) % extraImages.length;
+    lightboxImg.src = extraImages[extraIndex];
+  }
+  document.getElementById('lightboxPrev')?.addEventListener('click', (e) => { e.stopPropagation(); showExtra(-1); });
+  document.getElementById('lightboxNext')?.addEventListener('click', (e) => { e.stopPropagation(); showExtra(1); });
+  function updateLightboxNavVisibility(show) {
+    document.getElementById('lightboxPrev').style.display = show ? 'flex' : 'none';
+    document.getElementById('lightboxNext').style.display = show ? 'flex' : 'none';
+  }
+
+  /* ---------- Kontakt forma: povezivanje ture sa smjestajem ---------- */
+  const needsStay = document.getElementById('needsStay');
+  const stayField = document.getElementById('stayField');
+  needsStay?.addEventListener('change', () => {
+    stayField.style.display = needsStay.checked ? 'block' : 'none';
+  });
+
   /* ---------- Mobile menu ---------- */
   const header = document.getElementById('siteHeader');
   const hamburger = document.getElementById('hamburgerBtn');
@@ -71,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const div = document.createElement('div');
         div.className = 'gallery-item';
         div.innerHTML = `<img src="${item.img}" alt="Herz Routes — ${item.cat}" loading="lazy">`;
-        div.addEventListener('click', () => openLightbox(item.img));
+        div.addEventListener('click', () => { openLightbox(item.img); updateLightboxNavVisibility(false); });
         grid.appendChild(div);
       });
   }

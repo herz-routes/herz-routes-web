@@ -216,7 +216,7 @@
             <span>⏱ 2–3h</span><span>👥 6–20</span><span>🎯 <span data-en="Equipment included">Oprema uključena</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od <b>25€</b> <small data-en="/ person">/ osoba</small></div>
+            <div class="tour-price">od <b>15€</b> <small data-en="/ person">/ osoba</small></div>
             <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
           </div>
         </div>
@@ -314,16 +314,29 @@
     </div>
 
     <!--
-      PARTNERSKI APARTMANI — dodaj kartice ovdje kad dobiješ booking linkove.
-      Kopiraj jedan <div class="partner-stay"> blok po apartmanu, promijeni
-      naziv, sliku i "href" na pravi Booking.com / Airbnb link.
+      PARTNERSKI APARTMANI — dodaj kartice ovdje kad dobijes nazive i cijene.
+      Kopiraj jedan <div class="partner-stay"> blok po apartmanu; format:
+      naziv apartmana + okvirna cijena. Bez linkova za sada.
     -->
     <div class="partner-stays" id="partnerStays">
       <div class="partner-stay">
-        <span class="partner-name" data-en="Apartments — coming soon">Apartmani — uskoro</span>
-        <a href="#" class="btn btn-ghost btn-small" target="_blank" rel="noopener" data-en="Book →">Rezerviši →</a>
+        <span class="partner-name">Apartment Bridge <em data-en="(biker friendly)">(biker friendly)</em></span>
+        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Apartments Markovi Konaci <em data-en="(biker friendly)">(biker friendly)</em></span>
+        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Apartmani HM</span>
+        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Rooms M2</span>
+        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
       </div>
     </div>
+    <p class="price-disclaimer" data-en="Prices shown are approximate — please always confirm the current price with us before booking.">Prikazane cijene su okvirne — molimo uvijek provjerite tačnu cijenu sa nama prije rezervacije.</p>
   </div>
 </section>
 
@@ -357,7 +370,9 @@
 
 <div class="gallery-lightbox" id="lightbox">
   <button class="close" id="lightboxClose">&times;</button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Prethodna">&#8249;</button>
   <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Sljedeća">&#8250;</button>
 </div>
 
 <!-- ============ DODATNE AKTIVNOSTI ============ -->
@@ -398,6 +413,10 @@
       <div class="extra-item">
         <div class="extra-media" style="background-image:url('vozic.jpg')"></div>
         <span data-en="Tourist train">Turistički vozić</span>
+      </div>
+      <div class="extra-item">
+        <div class="extra-media" style="background-image:url('zipline.jpg')"></div>
+        <span data-en="Zipline">Zipline</span>
       </div>
     </div>
   </div>
@@ -527,9 +546,24 @@
               <option data-en="Forest paintball">Paintball u šumi</option>
               <option>Via ferrata</option>
               <option>Paragliding</option>
-              <option data-en="Tour + Accommodation package">Tura + Smještaj (paket)</option>
-              <option data-en="Accommodation only">Samo smještaj</option>
+              <option data-en="Accommodation only, no tour">Samo smještaj, bez ture</option>
               <option data-en="Not sure — general question">Nisam siguran/na — pitanje</option>
+            </select>
+          </div>
+          <div class="form-field form-field-checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" id="needsStay" name="needs_accommodation">
+              <span data-en="I also need accommodation for this tour">Treba mi i smještaj uz ovu turu</span>
+            </label>
+          </div>
+          <div class="form-field" id="stayField" style="display:none;">
+            <label for="accommodation" data-en="Preferred accommodation">Željeni smještaj</label>
+            <select id="accommodation" name="accommodation">
+              <option data-en="No preference — suggest something">Nemam preferencu — predložite vi</option>
+              <option>Apartment Bridge</option>
+              <option>Apartments Markovi Konaci</option>
+              <option>Apartmani HM</option>
+              <option>Rooms M2</option>
             </select>
           </div>
           <div class="form-field">
@@ -596,7 +630,7 @@
 
     <div class="footer-bottom">
       <span data-en="© 2026 Herz Routes Trebinje. All rights reserved.">© 2026 Herz Routes Trebinje. Sva prava zadržana.</span>
-      <span data-en="Made with ♥ in Herzegovina">Made with ♥ in Hercegovini</span>
+      <span data-en="Made with ♥ in Herzegovina">Made with ♥ in Herzegovina</span>
     </div>
   </div>
 </footer>
