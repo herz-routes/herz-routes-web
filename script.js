@@ -4,7 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ---------- Language switch (BS/EN) ---------- */
+  /* ---------- Language switch (single toggle button) ---------- */
   function setLang(lang) {
     document.querySelectorAll('[data-en]').forEach(el => {
       if (lang === 'en') {
@@ -23,12 +23,63 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
     document.documentElement.lang = lang;
-    document.querySelectorAll('.lang-switch button').forEach(b => {
-      b.classList.toggle('active', b.dataset.lang === lang);
-    });
+    const btn = document.getElementById('langToggle');
+    if (btn) {
+      btn.dataset.lang = lang;
+      btn.textContent = lang === 'en' ? 'BS' : 'EN';
+    }
   }
-  document.getElementById('langBs')?.addEventListener('click', () => setLang('bs'));
-  document.getElementById('langEn')?.addEventListener('click', () => setLang('en'));
+  document.getElementById('langToggle')?.addEventListener('click', () => {
+    const current = document.getElementById('langToggle').dataset.lang;
+    setLang(current === 'en' ? 'bs' : 'en');
+  });
+
+  /* ---------- Lightbox (shared: gallery + extras, both browsable) ---------- */
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  let currentImages = [];
+  let currentIndex = 0;
+
+  function openLightboxAt(images, index) {
+    currentImages = images;
+    currentIndex = index;
+    lightboxImg.src = currentImages[currentIndex];
+    lightbox.classList.add('open');
+    updateLightboxNavVisibility(currentImages.length > 1);
+  }
+  function showDelta(delta) {
+    currentIndex = (currentIndex + delta + currentImages.length) % currentImages.length;
+    lightboxImg.src = currentImages[currentIndex];
+  }
+  function updateLightboxNavVisibility(show) {
+    document.getElementById('lightboxPrev').style.display = show ? 'flex' : 'none';
+    document.getElementById('lightboxNext').style.display = show ? 'flex' : 'none';
+  }
+  document.getElementById('lightboxPrev')?.addEventListener('click', (e) => { e.stopPropagation(); showDelta(-1); });
+  document.getElementById('lightboxNext')?.addEventListener('click', (e) => { e.stopPropagation(); showDelta(1); });
+  document.getElementById('lightboxClose').addEventListener('click', () => {
+    lightbox.classList.remove('open');
+  });
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) lightbox.classList.remove('open');
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'ArrowLeft') showDelta(-1);
+    if (e.key === 'ArrowRight') showDelta(1);
+    if (e.key === 'Escape') lightbox.classList.remove('open');
+  });
+
+  /* ---------- Tour card photos — clickable browsing ---------- */
+  const tourMediaEls = Array.from(document.querySelectorAll('.tour-media'));
+  const tourImages = tourMediaEls.map(el => {
+    const m = el.style.backgroundImage.match(/url\(["']?(.*?)["']?\)/);
+    return m ? m[1] : '';
+  });
+  tourMediaEls.forEach((el, i) => {
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', () => openLightboxAt(tourImages, i));
+  });
 
   /* ---------- Extras (Dodatne aktivnosti) — clickable browsing ---------- */
   const extraMediaEls = Array.from(document.querySelectorAll('.extra-media'));
@@ -36,26 +87,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const m = el.style.backgroundImage.match(/url\(["']?(.*?)["']?\)/);
     return m ? m[1] : '';
   });
-  let extraIndex = 0;
   extraMediaEls.forEach((el, i) => {
     el.style.cursor = 'pointer';
-    el.addEventListener('click', () => {
-      extraIndex = i;
-      openLightbox(extraImages[extraIndex]);
-      updateLightboxNavVisibility(true);
-    });
+    el.addEventListener('click', () => openLightboxAt(extraImages, i));
   });
-
-  function showExtra(delta) {
-    extraIndex = (extraIndex + delta + extraImages.length) % extraImages.length;
-    lightboxImg.src = extraImages[extraIndex];
-  }
-  document.getElementById('lightboxPrev')?.addEventListener('click', (e) => { e.stopPropagation(); showExtra(-1); });
-  document.getElementById('lightboxNext')?.addEventListener('click', (e) => { e.stopPropagation(); showExtra(1); });
-  function updateLightboxNavVisibility(show) {
-    document.getElementById('lightboxPrev').style.display = show ? 'flex' : 'none';
-    document.getElementById('lightboxNext').style.display = show ? 'flex' : 'none';
-  }
 
   /* ---------- Kontakt forma: povezivanje ture sa smjestajem ---------- */
   const needsStay = document.getElementById('needsStay');
@@ -99,15 +134,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const grid = document.getElementById('galleryGrid');
   function renderGallery(filter) {
     grid.innerHTML = '';
-    galleryItems
-      .filter(item => filter === 'all' || item.cat === filter)
-      .forEach(item => {
-        const div = document.createElement('div');
-        div.className = 'gallery-item';
-        div.innerHTML = `<img src="${item.img}" alt="Herz Routes — ${item.cat}" loading="lazy">`;
-        div.addEventListener('click', () => { openLightbox(item.img); updateLightboxNavVisibility(false); });
-        grid.appendChild(div);
-      });
+    const filtered = galleryItems.filter(item => filter === 'all' || item.cat === filter);
+    const filteredImages = filtered.map(item => item.img);
+    filtered.forEach((item, i) => {
+      const div = document.createElement('div');
+      div.className = 'gallery-item';
+      div.innerHTML = `<img src="${item.img}" alt="Herz Routes — ${item.cat}" loading="lazy">`;
+      div.addEventListener('click', () => openLightboxAt(filteredImages, i));
+      grid.appendChild(div);
+    });
   }
   renderGallery('all');
 
@@ -117,20 +152,6 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.classList.add('active');
       renderGallery(btn.dataset.filter);
     });
-  });
-
-  /* ---------- Lightbox ---------- */
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightboxImg');
-  function openLightbox(src) {
-    lightboxImg.src = src;
-    lightbox.classList.add('open');
-  }
-  document.getElementById('lightboxClose').addEventListener('click', () => {
-    lightbox.classList.remove('open');
-  });
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) lightbox.classList.remove('open');
   });
 
   /* ---------- FAQ accordion ---------- */

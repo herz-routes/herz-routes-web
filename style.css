@@ -147,17 +147,15 @@ h1,h2,h3,h4{
 }
 .nav-links a:hover{ color: var(--red); }
 .lang-switch{
-  font-family: var(--font-mono);
-  font-size:0.75rem;
-  display:flex; gap:6px; align-items:center;
-  color:var(--steel);
+  display:flex; align-items:center;
 }
 .lang-switch button{
-  background:none; border:none; cursor:pointer;
-  font-family:inherit; color:inherit; font-size:inherit;
-  padding:2px 4px;
+  font-family: var(--font-mono); font-size:0.75rem; font-weight:600;
+  background:none; border:1px solid var(--steel); color:var(--ink-soft);
+  padding:6px 12px; border-radius:20px; cursor:pointer;
+  transition: all .2s ease;
 }
-.lang-switch button.active{ color:var(--ink); font-weight:700; text-decoration:underline; }
+.lang-switch button:hover{ border-color:var(--ink); color:var(--ink); }
 
 .nav-cta{ display:flex; align-items:center; gap:20px; }
 .hamburger{ display:none; background:none; border:none; cursor:pointer; }
