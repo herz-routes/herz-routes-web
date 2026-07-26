@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://herz-routes.github.io/herz-routes-web/sitemap.xml

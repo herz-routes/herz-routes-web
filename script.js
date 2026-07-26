@@ -4,34 +4,58 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ---------- Language switch (single toggle button) ---------- */
+  /* ---------- Language switch (dropdown: BS/EN/DE/FR/AR/FA) ---------- */
+  const RTL_LANGS = ['ar', 'fa'];
+  const LANG_LABELS = { bs: 'BS', en: 'EN', de: 'DE', fr: 'FR', ar: 'AR', fa: 'FA' };
+
   function setLang(lang) {
     document.querySelectorAll('[data-en]').forEach(el => {
-      if (lang === 'en') {
-        if (el.dataset.bsOriginal === undefined) el.dataset.bsOriginal = el.innerHTML;
-        el.innerHTML = el.dataset.en;
-      } else if (el.dataset.bsOriginal !== undefined) {
+      if (el.dataset.bsOriginal === undefined) el.dataset.bsOriginal = el.innerHTML;
+      const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1); // e.g. langDe
+      if (lang === 'bs') {
         el.innerHTML = el.dataset.bsOriginal;
+      } else if (el.dataset[key]) {
+        el.innerHTML = el.dataset[key];
+      } else if (el.dataset.en) {
+        el.innerHTML = el.dataset.en; // fallback to English if a translation is missing
       }
     });
     document.querySelectorAll('[data-en-placeholder]').forEach(el => {
-      if (lang === 'en') {
-        if (el.dataset.bsPlaceholder === undefined) el.dataset.bsPlaceholder = el.placeholder;
-        el.placeholder = el.dataset.enPlaceholder;
-      } else if (el.dataset.bsPlaceholder !== undefined) {
+      if (el.dataset.bsPlaceholder === undefined) el.dataset.bsPlaceholder = el.placeholder;
+      const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1) + 'Placeholder';
+      if (lang === 'bs') {
         el.placeholder = el.dataset.bsPlaceholder;
+      } else if (el.dataset[key]) {
+        el.placeholder = el.dataset[key];
+      } else if (el.dataset.enPlaceholder) {
+        el.placeholder = el.dataset.enPlaceholder;
       }
     });
     document.documentElement.lang = lang;
-    const btn = document.getElementById('langToggle');
-    if (btn) {
-      btn.dataset.lang = lang;
-      btn.textContent = lang === 'en' ? 'BS' : 'EN';
-    }
+    document.documentElement.dir = RTL_LANGS.includes(lang) ? 'rtl' : 'ltr';
+    document.body.classList.toggle('rtl-mode', RTL_LANGS.includes(lang));
+    const label = document.getElementById('langMenuLabel');
+    if (label) label.textContent = LANG_LABELS[lang] || lang.toUpperCase();
+    document.querySelectorAll('.lang-menu button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    closeLangMenu();
   }
-  document.getElementById('langToggle')?.addEventListener('click', () => {
-    const current = document.getElementById('langToggle').dataset.lang;
-    setLang(current === 'en' ? 'bs' : 'en');
+
+  const langMenuBtn = document.getElementById('langMenuBtn');
+  const langMenu = document.getElementById('langMenu');
+  function closeLangMenu() {
+    langMenu?.classList.remove('open');
+    langMenuBtn?.setAttribute('aria-expanded', 'false');
+  }
+  langMenuBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = langMenu.classList.toggle('open');
+    langMenuBtn.setAttribute('aria-expanded', String(isOpen));
+  });
+  document.querySelectorAll('.lang-menu button').forEach(btn => {
+    btn.addEventListener('click', () => setLang(btn.dataset.lang));
+  });
+  document.addEventListener('click', (e) => {
+    if (langMenu && !langMenu.contains(e.target) && e.target !== langMenuBtn) closeLangMenu();
   });
 
   /* ---------- Lightbox (shared: gallery + extras, both browsable) ---------- */
@@ -129,6 +153,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { cat: 'viaferrata',img: 'viaferrata2.jpg' },
     { cat: 'paragliding', img: 'paragliding.jpg' },
     { cat: 'paragliding', img: 'paragliding2.jpg' },
+    { cat: 'skuteri', img: 'skuteri.jpg' },
+    { cat: 'skuteri', img: 'skuteri2.jpg' },
   ];
 
   const grid = document.getElementById('galleryGrid');

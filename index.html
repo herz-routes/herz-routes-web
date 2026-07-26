@@ -29,20 +29,28 @@
     </a>
 
     <nav class="nav-links">
-      <a href="#home" data-en="Home">Početna</a>
-      <a href="#about" data-en="About">O nama</a>
-      <a href="#tours" data-en="Tours">Ture</a>
-      <a href="#stay" data-en="Stay">Smještaj</a>
-      <a href="#gallery" data-en="Gallery">Galerija</a>
-      <a href="#reviews" data-en="Reviews">Recenzije</a>
-      <a href="#contact" data-en="Contact">Kontakt</a>
+      <a href="#home" data-en="Home" data-lang-de="Startseite" data-lang-fr="Accueil" data-lang-ar="الرئيسية" data-lang-fa="خانه">Početna</a>
+      <a href="#about" data-en="About" data-lang-de="Über uns" data-lang-fr="À propos" data-lang-ar="من نحن" data-lang-fa="درباره ما">O nama</a>
+      <a href="#tours" data-en="Tours" data-lang-de="Touren" data-lang-fr="Circuits" data-lang-ar="الجولات" data-lang-fa="تورها">Ture</a>
+      <a href="#stay" data-en="Stay" data-lang-de="Unterkunft" data-lang-fr="Hébergement" data-lang-ar="الإقامة" data-lang-fa="اقامت">Smještaj</a>
+      <a href="#gallery" data-en="Gallery" data-lang-de="Galerie" data-lang-fr="Galerie" data-lang-ar="المعرض" data-lang-fa="گالری">Galerija</a>
+      <a href="#reviews" data-en="Reviews" data-lang-de="Bewertungen" data-lang-fr="Avis" data-lang-ar="التقييمات" data-lang-fa="نظرات">Recenzije</a>
+      <a href="#contact" data-en="Contact" data-lang-de="Kontakt" data-lang-fr="Contact" data-lang-ar="تواصل" data-lang-fa="تماس">Kontakt</a>
     </nav>
 
     <div class="nav-cta">
       <div class="lang-switch">
-        <button id="langToggle" data-lang="bs">EN</button>
+        <button id="langMenuBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langMenuLabel">EN</span></button>
+        <div class="lang-menu" id="langMenu">
+          <button data-lang="bs">Bosanski</button>
+          <button data-lang="en">English</button>
+          <button data-lang="de">Deutsch</button>
+          <button data-lang="fr">Français</button>
+          <button data-lang="ar">العربية</button>
+          <button data-lang="fa">فارسی</button>
+        </div>
       </div>
-      <a href="#contact" class="btn btn-primary" data-en="Book a tour">Rezerviši turu</a>
+      <a href="#contact" class="btn btn-primary" data-en="Book a tour" data-lang-de="Tour buchen" data-lang-fr="Réserver un circuit" data-lang-ar="احجز جولة" data-lang-fa="رزرو تور">Rezerviši turu</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Meni">
         <span></span><span></span><span></span>
       </button>
@@ -55,10 +63,10 @@
   <div class="hero-inner">
     <div class="eyebrow">N 42.7108° · E 18.3446° — TREBINJE, HERCEGOVINA</div>
     <div class="hero-ctas">
-      <a href="#tours" class="btn btn-light" data-en="View tours">Pogledaj ture</a>
-      <a href="#contact" class="btn btn-primary" data-en="Contact us">Kontaktiraj nas</a>
+      <a href="#tours" class="btn btn-light" data-en="View tours" data-lang-de="Touren ansehen" data-lang-fr="Voir les circuits" data-lang-ar="عرض الجولات" data-lang-fa="مشاهده تورها">Pogledaj ture</a>
+      <a href="#contact" class="btn btn-primary" data-en="Contact us" data-lang-de="Kontaktieren Sie uns" data-lang-fr="Contactez-nous" data-lang-ar="تواصلوا معنا" data-lang-fa="با ما تماس بگیرید">Kontaktiraj nas</a>
     </div>
-    <p class="hero-note" data-en="Accommodation also available — on its own or as part of a tour.">Nudimo i smještaj — samostalno ili u sklopu ture.</p>
+    <p class="hero-note" data-en="Accommodation also available — on its own or as part of a tour." data-lang-de="Unterkunft ist ebenfalls verfügbar — einzeln oder als Teil einer Tour." data-lang-fr="Hébergement également disponible — seul ou dans le cadre d'un circuit." data-lang-ar="الإقامة متوفرة أيضًا — بشكل منفصل أو كجزء من جولة." data-lang-fa="اقامت نیز در دسترس است — به‌صورت جداگانه یا همراه با تور.">Nudimo i smještaj — samostalno ili u sklopu ture.</p>
   </div>
   <div class="scroll-hint"><span>SCROLL</span><span class="line"></span></div>
 </section>
@@ -68,37 +76,37 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 01 — TKO SMO MI</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="About us">O nama</div>
-      <h2 data-en="The heart of Herzegovina, in motion">Srce Hercegovine, u pokretu</h2>
+      <div class="eyebrow" data-en="About us" data-lang-de="Über uns" data-lang-fr="À propos de nous" data-lang-ar="من نحن" data-lang-fa="درباره ما">O nama</div>
+      <h2 data-en="The heart of Herzegovina, in motion" data-lang-de="Das Herz der Herzegowina, in Bewegung" data-lang-fr="Le cœur de l'Herzégovine, en mouvement" data-lang-ar="قلب الهرسك، في حركة" data-lang-fa="قلب هرزگوین، در حرکت">Srce Hercegovine, u pokretu</h2>
     </div>
 
     <div class="about-grid">
       <div>
-        <p data-en="Herz Routes was born from a love of karst, the Trebišnjica river and the mountains surrounding Trebinje. Our team is made up of local guides, hikers, motorcycle enthusiasts and climbing instructors who lead every tour personally — because we know every trail, rapid and viewpoint.">Herz Routes je nastao iz ljubavi prema kršu, rijeci
+        <p data-en="Herz Routes was born from a love of karst, the Trebišnjica river and the mountains surrounding Trebinje. Our team is made up of local guides, hikers, motorcycle enthusiasts and climbing instructors who lead every tour personally — because we know every trail, rapid and viewpoint." data-lang-de="Herz Routes entstand aus der Liebe zum Karst, dem Fluss Trebišnjica und den Bergen rund um Trebinje. Unser Team besteht aus lokalen Guides, Wanderern, Motorradbegeisterten und Kletterlehrern, die jede Tour persönlich leiten — weil wir jeden Pfad, jede Stromschnelle und jeden Aussichtspunkt kennen." data-lang-fr="Herz Routes est né de l'amour du karst, de la rivière Trebišnjica et des montagnes entourant Trebinje. Notre équipe est composée de guides locaux, randonneurs, passionnés de moto et instructeurs d'escalade qui mènent personnellement chaque circuit — car nous connaissons chaque sentier, chaque rapide et chaque point de vue." data-lang-ar="وُلدت Herz Routes من حب الكارست ونهر تريبيشنيتسا والجبال المحيطة بتريبينيه. يتكون فريقنا من مرشدين محليين ومتسلقي جبال وعشاق دراجات نارية ومدربي تسلق يقودون كل جولة بأنفسهم — لأننا نعرف كل درب وكل منحدر مائي وكل نقطة إطلالة." data-lang-fa="هرز روتس از عشق به کارست، رودخانه تربیشنیتسا و کوه‌های اطراف تربینیه متولد شد. تیم ما متشکل از راهنماهای محلی، کوهنوردان، علاقه‌مندان به موتورسواری و مربیان صخره‌نوردی است که شخصاً هر تور را هدایت می‌کنند — چون ما هر مسیر، هر آبشار و هر چشم‌انداز را می‌شناسیم.">Herz Routes je nastao iz ljubavi prema kršu, rijeci
           Trebišnjici i planinama koje okružuju Trebinje. Naš tim čine lokalni
           vodiči, planinari, moto-entuzijasti i instruktori penjanja koji svaku
           turu vode lično — jer poznajemo svaku stazu, brzak i vidikovac.</p>
-        <p data-en="Whether you're looking for a calm day on the water or an adrenaline rush on a via ferrata, we build every tour around safety, authenticity and respect for the nature that surrounds us.">Bilo da tražite miran dan na vodi ili adrenalin
+        <p data-en="Whether you're looking for a calm day on the water or an adrenaline rush on a via ferrata, we build every tour around safety, authenticity and respect for the nature that surrounds us." data-lang-de="Ob Sie einen ruhigen Tag auf dem Wasser oder einen Adrenalinschub am Klettersteig suchen — wir gestalten jede Tour rund um Sicherheit, Authentizität und Respekt vor der uns umgebenden Natur." data-lang-fr="Que vous recherchiez une journée calme sur l'eau ou une montée d'adrénaline en via ferrata, nous construisons chaque circuit autour de la sécurité, de l'authenticité et du respect de la nature qui nous entoure." data-lang-ar="سواء كنتم تبحثون عن يوم هادئ على الماء أو جرعة أدرينالين في فيا فيراتا، نبني كل جولة حول السلامة والأصالة واحترام الطبيعة المحيطة بنا." data-lang-fa="چه به دنبال روزی آرام روی آب باشید یا هیجان آدرنالین در فیا فراتا، ما هر تور را بر پایه ایمنی، اصالت و احترام به طبیعت اطرافمان می‌سازیم.">Bilo da tražite miran dan na vodi ili adrenalin
           na via ferrati, gradimo svaku turu oko sigurnosti, autentičnosti i
           poštovanja prema prirodi koja nas okružuje.</p>
-        <p data-en="If adventure sports aren't really your thing right now, but you'd simply like to stroll through the old town and hear a bit about its history and best viewpoints, feel free to reach out — we're happy to show you around Trebinje the way we'd show it to a friend.">Ako trenutno niste za avanturizam, ali biste jednostavno voljeli
+        <p data-en="If adventure sports aren't really your thing right now, but you'd simply like to stroll through the old town and hear a bit about its history and best viewpoints, feel free to reach out — we're happy to show you around Trebinje the way we'd show it to a friend." data-lang-de="Wenn Abenteuersport gerade nicht Ihr Ding ist, Sie aber gerne durch die Altstadt schlendern und ein wenig über ihre Geschichte und die schönsten Aussichtspunkte erfahren möchten, melden Sie sich gerne — wir zeigen Ihnen Trebinje gerne so, wie wir es einem Freund zeigen würden." data-lang-fr="Si les sports d'aventure ne sont pas vraiment votre truc en ce moment, mais que vous aimeriez simplement flâner dans la vieille ville et en apprendre un peu sur son histoire et ses plus beaux points de vue, n'hésitez pas à nous contacter — nous serons heureux de vous faire visiter Trebinje comme nous le ferions pour un ami." data-lang-ar="إذا لم تكن رياضات المغامرة من اهتماماتكم حاليًا، لكنكم ترغبون ببساطة في التجول في المدينة القديمة والاستماع إلى بعض القصص عن تاريخها وأجمل إطلالاتها، فلا تترددوا في التواصل معنا — يسعدنا اصطحابكم في جولة في تريبينيه كما لو كنا نريها لصديق." data-lang-fa="اگر ورزش‌های ماجراجویانه در حال حاضر واقعاً به کارتان نمی‌آید، اما دوست دارید در شهر قدیمی قدم بزنید و کمی درباره تاریخ و بهترین چشم‌اندازهای آن بشنوید، با خیال راحت با ما تماس بگیرید — ما با کمال میل تربینیه را همان‌طور که به یک دوست نشان می‌دهیم به شما نشان خواهیم داد.">Ako trenutno niste za avanturizam, ali biste jednostavno voljeli
           prošetati starim gradom i čuti poneku priču o njegovoj istoriji i
           najljepšim vidicima, slobodno nam se javite — rado ćemo vas
           provesti kroz Trebinje, onako kako bismo pokazali gradić prijatelju.</p>
 
         <div class="safety-badges">
-          <span class="badge" data-en="Certified guides">Certificirani vodiči</span>
-          <span class="badge" data-en="Equipment included">Oprema uključena</span>
-          <span class="badge" data-en="Guest insurance">Osiguranje gostiju</span>
-          <span class="badge" data-en="Small groups, personal guiding">Mala grupa, lično vođenje</span>
+          <span class="badge" data-en="Certified guides" data-lang-de="Zertifizierte Guides" data-lang-fr="Guides certifiés" data-lang-ar="مرشدون معتمدون" data-lang-fa="راهنماهای دارای گواهینامه">Certificirani vodiči</span>
+          <span class="badge" data-en="Equipment included" data-lang-de="Ausrüstung inklusive" data-lang-fr="Équipement inclus" data-lang-ar="المعدات مشمولة" data-lang-fa="تجهیزات شامل می‌شود">Oprema uključena</span>
+          <span class="badge" data-en="Guest insurance" data-lang-de="Gästeversicherung" data-lang-fr="Assurance client" data-lang-ar="تأمين الضيوف" data-lang-fa="بیمه مهمانان">Osiguranje gostiju</span>
+          <span class="badge" data-en="Small groups, personal guiding" data-lang-de="Kleine Gruppen, persönliche Führung" data-lang-fr="Petits groupes, accompagnement personnalisé" data-lang-ar="مجموعات صغيرة، إرشاد شخصي" data-lang-fa="گروه‌های کوچک، راهنمایی شخصی">Mala grupa, lično vođenje</span>
         </div>
       </div>
 
       <div>
         <div class="about-stats">
-          <div class="stat"><b>500+</b><span data-en="Happy guests">Zadovoljnih gostiju</span></div>
-          <div class="stat"><b>8</b><span data-en="Types of adventure">Vrsta avantura</span></div>
-          <div class="stat"><b>8</b><span data-en="Years of experience">Godina iskustva</span></div>
+          <div class="stat"><b>500+</b><span data-en="Happy guests" data-lang-de="Zufriedene Gäste" data-lang-fr="Clients satisfaits" data-lang-ar="ضيوف سعداء" data-lang-fa="مهمانان راضی">Zadovoljnih gostiju</span></div>
+          <div class="stat"><b>8</b><span data-en="Types of adventure" data-lang-de="Arten von Abenteuern" data-lang-fr="Types d'aventures" data-lang-ar="أنواع المغامرات" data-lang-fa="انواع ماجراجویی">Vrsta avantura</span></div>
+          <div class="stat"><b>8</b><span data-en="Years of experience" data-lang-de="Jahre Erfahrung" data-lang-fr="Années d'expérience" data-lang-ar="سنوات الخبرة" data-lang-fa="سال‌های تجربه">Godina iskustva</span></div>
         </div>
       </div>
     </div>
@@ -110,153 +118,173 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 02 — IZABERI SVOJU RUTU</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="Tours">Ture</div>
-      <h2 data-en="Eight routes through Herzegovina">Osam ruta kroz Hercegovinu</h2>
-      <p data-en="Every tour is guided, with basic equipment and a local guide included.">Svaka tura je vođena, sa uključenom osnovnom opremom i lokalnim vodičem.</p>
+      <div class="eyebrow" data-en="Tours" data-lang-de="Touren" data-lang-fr="Circuits" data-lang-ar="الجولات" data-lang-fa="تورها">Ture</div>
+      <h2 data-en="Eight routes through Herzegovina" data-lang-de="Acht Routen durch die Herzegowina" data-lang-fr="Huit itinéraires à travers l'Herzégovine" data-lang-ar="ثماني طرق عبر الهرسك" data-lang-fa="هشت مسیر در سراسر هرزگوین">Osam ruta kroz Hercegovinu</h2>
+      <p data-en="Every tour is guided, with basic equipment and a local guide included." data-lang-de="Jede Tour wird geführt, inklusive Grundausrüstung und lokalem Guide." data-lang-fr="Chaque circuit est guidé, avec équipement de base et guide local inclus." data-lang-ar="كل جولة مصحوبة بمرشد، مع تضمين المعدات الأساسية ومرشد محلي." data-lang-fa="هر تور با راهنما برگزار می‌شود و تجهیزات پایه و راهنمای محلی شامل آن است.">Svaka tura je vođena, sa uključenom osnovnom opremom i lokalnim vodičem.</p>
+      <span class="plan-ahead-note" data-en="📅 Plan ahead — popular dates fill up quickly." data-lang-de="📅 Planen Sie voraus — beliebte Termine sind schnell ausgebucht." data-lang-fr="📅 Planifiez à l'avance — les dates populaires se remplissent vite." data-lang-ar="📅 خططوا مسبقًا — المواعيد المرغوبة تُحجز بسرعة." data-lang-fa="📅 از قبل برنامه‌ریزی کنید — تاریخ‌های محبوب زود پر می‌شوند.">📅 Planirajte unaprijed — popularni termini se brzo popune.</span>
     </div>
 
     <div class="tours-grid">
 
       <!-- 1 Planinarenje -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('hiking.jpg')">
-          <span class="tour-tag" data-en="Easy — all levels">Lako — svi nivoi</span>
+        <div class="tour-media" style="background-image:url('hiking.jpg')" role="img" aria-label="Planinarenje i vidikovci u Hercegovini">
+          <span class="tour-tag" data-en="Easy — all levels" data-lang-de="Einfach — alle Niveaus" data-lang-fr="Facile — tous niveaux" data-lang-ar="سهل — لجميع المستويات" data-lang-fa="آسان — همه سطوح">Lako — svi nivoi</span>
         </div>
         <div class="tour-body">
-          <h3 data-en="Hiking & viewpoints">Planinarenje &amp; vidikovci</h3>
-          <p data-en="A walking tour to the most beautiful viewpoints, with panoramas of Trebinje and the Trebišnjica valley.">Pješačka tura do najljepših vidikovaca sa
+          <h3 data-en="Hiking & viewpoints" data-lang-de="Wandern &amp; Aussichtspunkte" data-lang-fr="Randonnée &amp; points de vue" data-lang-ar="المشي وإطلالات بانورامية" data-lang-fa="کوهنوردی و چشم‌اندازها">Planinarenje &amp; vidikovci</h3>
+          <p data-en="A walking tour to the most beautiful viewpoints, with panoramas of Trebinje and the Trebišnjica valley." data-lang-de="Eine Wandertour zu den schönsten Aussichtspunkten, mit Panoramablick auf Trebinje und das Tal der Trebišnjica." data-lang-fr="Une randonnée pédestre vers les plus beaux points de vue, avec panorama sur Trebinje et la vallée de la Trebišnjica." data-lang-ar="جولة سيرًا على الأقدام إلى أجمل الإطلالات، مع مناظر بانورامية لتريبينيه ووادي تريبيشنيتسا." data-lang-fa="یک تور پیاده‌روی به زیباترین چشم‌اندازها، با مناظر پانوراما از تربینیه و دره تربیشنیتسا.">Pješačka tura do najljepših vidikovaca sa
             panoramom Trebinja i doline Trebišnjice.</p>
           <div class="tour-meta">
-            <span>⏱ 3–4h</span><span>👥 <span data-en="up to 12">do 12</span></span><span>📏 <span data-en="Routes 100–160 km">Rute 100–160 km</span></span>
+            <span>⏱ 3–4h</span><span>👥 <span data-en="up to 12" data-lang-de="bis zu 12" data-lang-fr="jusqu'à 12" data-lang-ar="حتى 12" data-lang-fa="تا ۱۲ نفر">do 12</span></span><span>📏 <span data-en="Routes 100–160 km" data-lang-de="Routen 100–160 km" data-lang-fr="Itinéraires de 100 à 160 km" data-lang-ar="مسارات 100-160 كم" data-lang-fa="مسیرهای ۱۰۰ تا ۱۶۰ کیلومتر">Rute 100–160 km</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od <b>70€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price">od <b>70€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
 
       <!-- 2 Moto ture -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('moto.jpg')">
-          <span class="tour-tag" data-en="Moderate">Srednje</span>
+        <div class="tour-media" style="background-image:url('moto.jpg')" role="img" aria-label="Moto tura makadamom kroz Hercegovinu">
+          <span class="tour-tag" data-en="Moderate" data-lang-de="Mittel" data-lang-fr="Modéré" data-lang-ar="متوسط" data-lang-fa="متوسط">Srednje</span>
         </div>
         <div class="tour-body">
-          <h3 data-en="Motorcycle tours — gravel roads">Moto ture — makadam</h3>
-          <p data-en="A group ride along the gravel and mountain routes of Herzegovina, for riders of every experience level.">Grupna vožnja makadamskim i planinskim rutama
+          <h3 data-en="Motorcycle tours — gravel roads" data-lang-de="Motorradtouren — Schotterpisten" data-lang-fr="Tours en moto — routes de gravier" data-lang-ar="جولات الدراجات النارية — طرق ترابية" data-lang-fa="تور موتورسواری — جاده‌های شنی">Moto ture — makadam</h3>
+          <p data-en="A group ride along the gravel and mountain routes of Herzegovina, for riders of every experience level." data-lang-de="Eine Gruppenfahrt entlang der Schotter- und Bergrouten der Herzegowina, für Fahrer jeder Erfahrungsstufe." data-lang-fr="Une randonnée de groupe sur les routes de gravier et de montagne d'Herzégovine, pour motards de tous niveaux." data-lang-ar="رحلة جماعية عبر الطرق الترابية والجبلية في الهرسك، لجميع مستويات الخبرة." data-lang-fa="یک تور گروهی در مسیرهای شنی و کوهستانی هرزگوین، برای موتورسواران در همه سطوح تجربه.">Grupna vožnja makadamskim i planinskim rutama
             Hercegovine, za motocikliste svih iskustava.</p>
           <div class="tour-meta">
-            <span>⏱ <span data-en="Full day">Cijeli dan</span></span><span>👥 <span data-en="groups">grupe</span></span><span>🏍 <span data-en="Own motorcycle">Vlastiti motocikl</span></span>
+            <span>⏱ <span data-en="Full day" data-lang-de="Ganzer Tag" data-lang-fr="Journée complète" data-lang-ar="يوم كامل" data-lang-fa="تمام روز">Cijeli dan</span></span><span>👥 <span data-en="groups" data-lang-de="Gruppen" data-lang-fr="groupes" data-lang-ar="مجموعات" data-lang-fa="گروه‌ها">grupe</span></span><span>🏍 <span data-en="Own motorcycle" data-lang-de="Eigenes Motorrad" data-lang-fr="Moto personnelle" data-lang-ar="دراجة نارية خاصة" data-lang-fa="موتورسیکلت شخصی">Vlastiti motocikl</span></span>
           </div>
           <ul class="price-breakdown">
-            <li><span data-en="Own motorcycle">Vlastiti motocikl</span> <b>100€</b></li>
-            <li><span data-en="Motorcycle rental (+)">Iznajmljivanje motora (+)</span> <b>150€</b></li>
-            <li><span data-en="With guide + accommodation">Sa vodičem + smještaj</span> <b>200–250€</b></li>
+            <li><span data-en="Own motorcycle" data-lang-de="Eigenes Motorrad" data-lang-fr="Moto personnelle" data-lang-ar="دراجة نارية خاصة" data-lang-fa="موتورسیکلت شخصی">Vlastiti motocikl</span> <b>100€</b></li>
+            <li><span data-en="Motorcycle rental (+)" data-lang-de="Motorradvermietung (+)" data-lang-fr="Location de moto (+)" data-lang-ar="تأجير دراجة نارية (+)" data-lang-fa="اجاره موتورسیکلت (+)">Iznajmljivanje motora (+)</span> <b>150€</b></li>
+            <li><span data-en="With guide + accommodation" data-lang-de="Mit Guide + Unterkunft" data-lang-fr="Avec guide + hébergement" data-lang-ar="مع مرشد + إقامة" data-lang-fa="با راهنما + اقامت">Sa vodičem + smještaj</span> <b>200–250€</b></li>
           </ul>
           <div class="tour-footer">
-            <div class="tour-price">od <b>100€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price">od <b>100€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
 
       <!-- 4 Enduro -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('enduro.jpg')">
-          <span class="tour-tag risk" data-en="Advanced">Napredno</span>
+        <div class="tour-media" style="background-image:url('enduro.jpg')" role="img" aria-label="Enduro avantura na zalasku sunca">
+          <span class="tour-tag risk" data-en="Advanced" data-lang-de="Fortgeschritten" data-lang-fr="Avancé" data-lang-ar="متقدم" data-lang-fa="پیشرفته">Napredno</span>
         </div>
         <div class="tour-body">
-          <h3 data-en="Enduro adventure">Enduro avantura</h3>
-          <p data-en="A technically demanding route through mountain paths and hills — for experienced enduro riders.">Tehnički zahtjevnija ruta kroz planinske puteve
+          <h3 data-en="Enduro adventure" data-lang-de="Enduro-Abenteuer" data-lang-fr="Aventure enduro" data-lang-ar="مغامرة إندورو" data-lang-fa="ماجراجویی اندورو">Enduro avantura</h3>
+          <p data-en="A technically demanding route through mountain paths and hills — for experienced enduro riders." data-lang-de="Eine technisch anspruchsvolle Route durch Bergpfade und Hügel — für erfahrene Enduro-Fahrer." data-lang-fr="Un itinéraire techniquement exigeant à travers des sentiers de montagne et des collines — pour pilotes enduro expérimentés." data-lang-ar="مسار تقني صعب عبر الممرات الجبلية والتلال — لراكبي الإندورو ذوي الخبرة." data-lang-fa="مسیری از نظر فنی دشوار در میان کوره‌راه‌ها و تپه‌ها — برای موتورسواران باتجربه اندورو.">Tehnički zahtjevnija ruta kroz planinske puteve
             i brda — za iskusne enduro vozače.</p>
           <div class="tour-meta">
-            <span>⏱ 5–6h</span><span>👥 <span data-en="up to 6">do 6</span></span><span>⚠ <span data-en="Experience required">Potrebno iskustvo</span></span>
+            <span>⏱ 5–6h</span><span>👥 <span data-en="up to 6" data-lang-de="bis zu 6" data-lang-fr="jusqu'à 6" data-lang-ar="حتى 6" data-lang-fa="تا ۶ نفر">do 6</span></span><span>⚠ <span data-en="Experience required" data-lang-de="Erfahrung erforderlich" data-lang-fr="Expérience requise" data-lang-ar="تلزم خبرة" data-lang-fa="نیاز به تجربه">Potrebno iskustvo</span></span>
           </div>
           <ul class="price-breakdown">
-            <li><span data-en="Own motorcycle">Vlastiti motocikl</span> <b>100€</b></li>
-            <li><span data-en="Motorcycle rental (+)">Iznajmljivanje motora (+)</span> <b>150€</b></li>
-            <li><span data-en="With guide + accommodation">Sa vodičem + smještaj</span> <b>200–250€</b></li>
+            <li><span data-en="Own motorcycle" data-lang-de="Eigenes Motorrad" data-lang-fr="Moto personnelle" data-lang-ar="دراجة نارية خاصة" data-lang-fa="موتورسیکلت شخصی">Vlastiti motocikl</span> <b>100€</b></li>
+            <li><span data-en="Motorcycle rental (+)" data-lang-de="Motorradvermietung (+)" data-lang-fr="Location de moto (+)" data-lang-ar="تأجير دراجة نارية (+)" data-lang-fa="اجاره موتورسیکلت (+)">Iznajmljivanje motora (+)</span> <b>150€</b></li>
+            <li><span data-en="With guide + accommodation" data-lang-de="Mit Guide + Unterkunft" data-lang-fr="Avec guide + hébergement" data-lang-ar="مع مرشد + إقامة" data-lang-fa="با راهنما + اقامت">Sa vodičem + smještaj</span> <b>200–250€</b></li>
           </ul>
           <div class="tour-footer">
-            <div class="tour-price">od <b>100€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price">od <b>100€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
 
       <!-- 5 Barka -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('boat.jpg')">
-          <span class="tour-tag" data-en="Easy — all levels">Lako — svi nivoi</span>
+        <div class="tour-media" style="background-image:url('boat.jpg')" role="img" aria-label="Vožnja barkom rijekom Trebišnjicom">
+          <span class="tour-tag" data-en="Easy — all levels" data-lang-de="Einfach — alle Niveaus" data-lang-fr="Facile — tous niveaux" data-lang-ar="سهل — لجميع المستويات" data-lang-fa="آسان — همه سطوح">Lako — svi nivoi</span>
         </div>
         <div class="tour-body">
-          <h3 data-en="Boat ride">Vožnja barkom</h3>
-          <p data-en="A relaxed boat ride down the Trebišnjica, perfect for families and couples.">Opuštena vožnja barkom niz Trebišnjicu,
+          <h3 data-en="Boat ride" data-lang-de="Bootsfahrt" data-lang-fr="Balade en bateau" data-lang-ar="رحلة بالقارب" data-lang-fa="قایق‌سواری">Vožnja barkom</h3>
+          <p data-en="A relaxed boat ride down the Trebišnjica, perfect for families and couples." data-lang-de="Eine entspannte Bootsfahrt auf der Trebišnjica, perfekt für Familien und Paare." data-lang-fr="Une balade en bateau relaxante sur la Trebišnjica, parfaite pour les familles et les couples." data-lang-ar="رحلة هادئة بالقارب على نهر تريبيشنيتسا، مثالية للعائلات والأزواج." data-lang-fa="یک قایق‌سواری آرام در رودخانه تربیشنیتسا، مناسب برای خانواده‌ها و زوج‌ها.">Opuštena vožnja barkom niz Trebišnjicu,
             savršena za porodice i parove.</p>
           <div class="tour-meta">
-            <span>⏱ 45 <span data-en="min">min</span></span><span>👥 <span data-en="4 to 10 people">4 do 10 osoba</span></span><span>📍 <span data-en="Transport included">Uključen transport</span></span>
+            <span>⏱ 45 <span data-en="min" data-lang-de="Min." data-lang-fr="min" data-lang-ar="دقيقة" data-lang-fa="دقیقه">min</span></span><span>👥 <span data-en="4 to 10 people" data-lang-de="4 bis 10 Personen" data-lang-fr="4 à 10 personnes" data-lang-ar="4 إلى 10 أشخاص" data-lang-fa="۴ تا ۱۰ نفر">4 do 10 osoba</span></span><span>📍 <span data-en="Transport included" data-lang-de="Transport inklusive" data-lang-fr="Transport inclus" data-lang-ar="النقل مشمول" data-lang-fa="وسیله نقلیه شامل می‌شود">Uključen transport</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od <b>25€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price">od <b>25€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
 
       <!-- 6 Paintball -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('paintball.jpg')">
-          <span class="tour-tag risk" data-en="Equipment required">Potrebna oprema</span>
+        <div class="tour-media" style="background-image:url('paintball.jpg')" role="img" aria-label="Paintball u šumi kod Trebinja">
+          <span class="tour-tag risk" data-en="Equipment required" data-lang-de="Ausrüstung erforderlich" data-lang-fr="Équipement requis" data-lang-ar="يلزم توفر معدات" data-lang-fa="نیاز به تجهیزات">Potrebna oprema</span>
         </div>
         <div class="tour-body">
-          <h3 data-en="Forest paintball">Paintball u šumi</h3>
-          <p data-en="Action in a natural forest setting — great for groups of friends and team-building.">Akcija u prirodnom šumskom okruženju —
+          <h3 data-en="Forest paintball" data-lang-de="Paintball im Wald" data-lang-fr="Paintball en forêt" data-lang-ar="بينتبول في الغابة" data-lang-fa="پینت‌بال در جنگل">Paintball u šumi</h3>
+          <p data-en="Action in a natural forest setting — great for groups of friends and team-building." data-lang-de="Action in natürlicher Waldumgebung — ideal für Freundesgruppen und Teambuilding." data-lang-fr="De l'action dans un cadre forestier naturel — idéal pour les groupes d'amis et le team-building." data-lang-ar="حركة وإثارة في بيئة غابات طبيعية — رائعة لمجموعات الأصدقاء وبناء الفريق." data-lang-fa="هیجان در محیطی طبیعی و جنگلی — عالی برای گروه‌های دوستانه و تیم‌سازی.">Akcija u prirodnom šumskom okruženju —
             odlično za grupe prijatelja i team-building.</p>
           <div class="tour-meta">
-            <span>⏱ 2–3h</span><span>👥 6–20</span><span>🎯 <span data-en="Equipment included">Oprema uključena</span></span>
+            <span>⏱ 2–3h</span><span>👥 6–20</span><span>🎯 <span data-en="Equipment included" data-lang-de="Ausrüstung inklusive" data-lang-fr="Équipement inclus" data-lang-ar="المعدات مشمولة" data-lang-fa="تجهیزات شامل می‌شود">Oprema uključena</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od <b>15€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price">od <b>15€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
 
       <!-- 7 Via ferrata -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('viaferrata.jpg')">
-          <span class="tour-tag risk" data-en="Not for beginners">Nije za početnike</span>
+        <div class="tour-media" style="background-image:url('viaferrata.jpg')" role="img" aria-label="Via ferrata penjanje na stijenama">
+          <span class="tour-tag" data-en="Beginners &amp; advanced" data-lang-de="Anfänger &amp; Fortgeschrittene" data-lang-fr="Débutants &amp; avancés" data-lang-ar="للمبتدئين والمتقدمين" data-lang-fa="مبتدی و پیشرفته">Početnici i napredni</span>
         </div>
         <div class="tour-body">
           <h3>Via ferrata</h3>
-          <p data-en="Secured climbing along the rock faces of Herzegovina's canyons, with full protective equipment and an instructor.">Osigurano penjanje uz stijene kanjona
+          <p data-en="Secured climbing along the rock faces of Herzegovina's canyons, with full protective equipment and an instructor." data-lang-de="Gesichertes Klettern entlang der Felswände der Schluchten der Herzegowina, mit vollständiger Schutzausrüstung und einem Instruktor." data-lang-fr="Escalade sécurisée le long des parois rocheuses des canyons d'Herzégovine, avec équipement de protection complet et un instructeur." data-lang-ar="تسلق مؤمّن على طول الجدران الصخرية لأخاديد الهرسك، مع معدات حماية كاملة ومدرب." data-lang-fa="صخره‌نوردی ایمن در امتداد دیواره‌های صخره‌ای دره‌های هرزگوین، همراه با تجهیزات محافظتی کامل و یک مربی.">Osigurano penjanje uz stijene kanjona
             Hercegovine, uz punu zaštitnu opremu i instruktora.</p>
           <div class="tour-meta">
-            <span>⏱ 3h</span><span>👥 <span data-en="up to 6">do 6</span></span><span>🪢 <span data-en="Equipment included">Oprema uključena</span></span>
+            <span>⏱ 3h</span><span>👥 <span data-en="up to 6" data-lang-de="bis zu 6" data-lang-fr="jusqu'à 6" data-lang-ar="حتى 6" data-lang-fa="تا ۶ نفر">do 6</span></span><span>🪢 <span data-en="Equipment included" data-lang-de="Ausrüstung inklusive" data-lang-fr="Équipement inclus" data-lang-ar="المعدات مشمولة" data-lang-fa="تجهیزات شامل می‌شود">Oprema uključena</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price">od <b>50€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price">od <b>50€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
 
       <!-- 8 Paragliding -->
       <article class="tour-card">
-        <div class="tour-media" style="background-image:url('paragliding.jpg')">
-          <span class="tour-tag risk" data-en="Advanced — tandem flight">Napredno — tandem let</span>
+        <div class="tour-media" style="background-image:url('paragliding.jpg')" role="img" aria-label="Tandem paragliding let iznad Trebinja">
+          <span class="tour-tag risk" data-en="Advanced — tandem flight" data-lang-de="Fortgeschritten — Tandemflug" data-lang-fr="Avancé — vol en tandem" data-lang-ar="متقدم — طيران ترادفي" data-lang-fa="پیشرفته — پرواز تاندم">Napredno — tandem let</span>
         </div>
         <div class="tour-body">
           <h3>Paragliding</h3>
-          <p data-en="A tandem paragliding flight above Trebinje and the Herzegovina karst, with a certified pilot — an unforgettable view from above.">Tandem let paraglajderom iznad Trebinja
+          <p data-en="A tandem paragliding flight above Trebinje and the Herzegovina karst, with a certified pilot — an unforgettable view from above." data-lang-de="Ein Tandem-Gleitschirmflug über Trebinje und den Karst der Herzegowina, mit einem zertifizierten Piloten — ein unvergesslicher Blick von oben." data-lang-fr="Un vol en parapente biplace au-dessus de Trebinje et du karst d'Herzégovine, avec un pilote certifié — une vue inoubliable d'en haut." data-lang-ar="رحلة طيران شراعي ترادفي فوق تريبينيه وكارست الهرسك، مع طيار معتمد — منظر لا يُنسى من الأعلى." data-lang-fa="یک پرواز پاراگلایدینگ تاندم بر فراز تربینیه و کارست هرزگوین، همراه با خلبان دارای گواهینامه — منظره‌ای فراموش‌نشدنی از بالا.">Tandem let paraglajderom iznad Trebinja
             i hercegovačkog krša, sa certificiranim pilotom — nezaboravan
             pogled iz vazduha.</p>
           <div class="tour-meta">
-            <span>⏱ 20–30 <span data-en="min">min</span></span><span>👥 <span data-en="1-on-1 tandem">1-na-1 tandem</span></span><span>🪂 <span data-en="Weather dependent">Zavisno od vremena</span></span>
+            <span>⏱ 20–30 <span data-en="min" data-lang-de="Min." data-lang-fr="min" data-lang-ar="دقيقة" data-lang-fa="دقیقه">min</span></span><span>👥 <span data-en="1-on-1 tandem" data-lang-de="1-zu-1 Tandem" data-lang-fr="tandem en tête-à-tête" data-lang-ar="ترادفي فردي" data-lang-fa="تاندم یک‌به‌یک">1-na-1 tandem</span></span><span>🪂 <span data-en="Weather dependent" data-lang-de="Wetterabhängig" data-lang-fr="Selon la météo" data-lang-ar="حسب حالة الطقس" data-lang-fa="بسته به شرایط آب‌وهوا">Zavisno od vremena</span></span>
           </div>
           <div class="tour-footer">
-            <div class="tour-price"><b>150€</b> <small data-en="/ person">/ osoba</small></div>
-            <a href="#contact" class="btn btn-ghost" data-en="Book">Rezerviši</a>
+            <div class="tour-price"><b>150€</b> <small data-en="/ person" data-lang-de="/ Person" data-lang-fr="/ personne" data-lang-ar="/ شخص" data-lang-fa="/ نفر">/ osoba</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 Skuteri -->
+      <article class="tour-card">
+        <div class="tour-media" style="background-image:url('skuteri.jpg')" role="img" aria-label="Retro skuteri Herz Routes Trebinje">
+          <span class="tour-tag" data-en="Easy — no license needed" data-lang-de="Einfach — kein Führerschein nötig" data-lang-fr="Facile — sans permis" data-lang-ar="سهل — بدون رخصة" data-lang-fa="آسان — بدون نیاز به گواهینامه">Lako — bez posebne dozvole</span>
+        </div>
+        <div class="tour-body">
+          <h3 data-en="Scooter rental" data-lang-de="Rollerverleih" data-lang-fr="Location de scooter" data-lang-ar="تأجير الدراجات النارية الصغيرة" data-lang-fa="اجاره اسکوتر">Iznajmljivanje skutera</h3>
+          <p data-en="Explore Trebinje and the surrounding area at your own pace on a retro-style scooter — simple, fun and flexible." data-lang-de="Erkunden Sie Trebinje und die Umgebung in Ihrem eigenen Tempo auf einem Roller im Retro-Stil — einfach, spaßig und flexibel." data-lang-fr="Explorez Trebinje et ses environs à votre rythme sur un scooter au style rétro — simple, amusant et flexible." data-lang-ar="استكشفوا تريبينيه والمناطق المحيطة بها بالسرعة التي تناسبكم على دراجة نارية صغيرة بطراز كلاسيكي — بسيطة وممتعة ومرنة." data-lang-fa="تربینیه و اطراف آن را با سرعت دلخواه خود روی یک اسکوتر با طراحی رترو کاوش کنید — ساده، سرگرم‌کننده و انعطاف‌پذیر.">Istražite Trebinje i okolinu svojim tempom
+            na retro skuteru — jednostavno, zabavno i fleksibilno.</p>
+          <div class="tour-meta">
+            <span>📅 <span data-en="1–3 days" data-lang-de="1–3 Tage" data-lang-fr="1 à 3 jours" data-lang-ar="1-3 أيام" data-lang-fa="۱ تا ۳ روز">1–3 dana</span></span><span>👥 <span data-en="1–2 people" data-lang-de="1–2 Personen" data-lang-fr="1 à 2 personnes" data-lang-ar="1-2 أشخاص" data-lang-fa="۱ تا ۲ نفر">1–2 osobe</span></span><span>🛵 <span data-en="Helmet included" data-lang-de="Helm inklusive" data-lang-fr="Casque inclus" data-lang-ar="خوذة مشمولة" data-lang-fa="کلاه ایمنی شامل می‌شود">Kaciga uključena</span></span>
+          </div>
+          <div class="tour-footer">
+            <div class="tour-price">od <b>40€</b> <small data-en="/ day" data-lang-de="/ Tag" data-lang-fr="/ jour" data-lang-ar="/ يوم" data-lang-fa="/ روز">/ dan</small></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
           </div>
         </div>
       </article>
@@ -270,45 +298,63 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 03 — GDJE PRENOĆITI</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="Accommodation">Smještaj</div>
-      <h2 data-en="A tour is only half the story">Tura je samo pola priče</h2>
-      <p data-en="We also offer accommodation in Trebinje — whether you're travelling alone, with a partner or in a group. Combine it with a tour or book just the stay.">Nudimo i smještaj u Trebinju — bilo da putujete sami, sa partnerom
+      <div class="eyebrow" data-en="Accommodation" data-lang-de="Unterkunft" data-lang-fr="Hébergement" data-lang-ar="الإقامة" data-lang-fa="اقامت">Smještaj</div>
+      <h2 data-en="A tour is only half the story" data-lang-de="Eine Tour ist nur die halbe Geschichte" data-lang-fr="Une visite ne raconte que la moitié de l'histoire" data-lang-ar="الجولة ليست سوى نصف القصة" data-lang-fa="تور فقط نیمی از ماجراست">Tura je samo pola priče</h2>
+      <p data-en="We also offer accommodation in Trebinje — whether you're travelling alone, with a partner or in a group. Combine it with a tour or book just the stay." data-lang-de="Wir bieten auch Unterkünfte in Trebinje an — egal ob Sie allein, zu zweit oder in der Gruppe reisen. Kombinieren Sie es mit einer Tour oder buchen Sie nur den Aufenthalt." data-lang-fr="Nous proposons également des hébergements à Trebinje — que vous voyagiez seul, en couple ou en groupe. Combinez-le avec un circuit ou réservez uniquement le séjour." data-lang-ar="نقدم أيضًا الإقامة في تريبينيه — سواء كنتم تسافرون بمفردكم أو مع شريك أو في مجموعة. اجمعوها مع جولة أو احجزوا الإقامة فقط." data-lang-fa="ما همچنین اقامت در تربینیه را ارائه می‌دهیم — چه به‌تنهایی سفر کنید، چه با همراه یا در گروه. آن را با یک تور ترکیب کنید یا فقط اقامت را رزرو کنید.">Nudimo i smještaj u Trebinju — bilo da putujete sami, sa partnerom
         ili u grupi. Kombinujte sa turom ili rezervišite samo noćenje.</p>
     </div>
 
     <div class="stay-grid">
       <article class="stay-card">
         <div class="stay-media" style="background-image:url('hero.jpg')">
-          <span class="tour-tag" data-en="Most popular">Najpopularnije</span>
+          <span class="tour-tag" data-en="Most popular" data-lang-de="Am beliebtesten" data-lang-fr="Le plus populaire" data-lang-ar="الأكثر شيوعًا" data-lang-fa="محبوب‌ترین">Najpopularnije</span>
         </div>
         <div class="stay-body">
-          <h3 data-en="Tour + Accommodation">Tura + Smještaj</h3>
-          <p data-en="Combine any of our 8 tours with a stay in Trebinje — ideal for guests coming from outside the city who want a complete package without logistics to worry about.">Kombinujte bilo koju od naših 8 tura sa
+          <h3 data-en="Tour + Accommodation" data-lang-de="Tour + Unterkunft" data-lang-fr="Circuit + Hébergement" data-lang-ar="جولة + إقامة" data-lang-fa="تور + اقامت">Tura + Smještaj</h3>
+          <p data-en="Combine any of our 8 tours with a stay in Trebinje — ideal for guests coming from outside the city who want a complete package without logistics to worry about." data-lang-de="Kombinieren Sie eine unserer 8 Touren mit einem Aufenthalt in Trebinje — ideal für Gäste von außerhalb, die ein Komplettpaket ohne Logistiksorgen wünschen." data-lang-fr="Combinez l'un de nos 8 circuits avec un séjour à Trebinje — idéal pour les visiteurs venus d'ailleurs qui souhaitent un forfait complet sans souci logistique." data-lang-ar="اجمعوا بين أي من جولاتنا الثماني وإقامة في تريبينيه — مثالي للضيوف القادمين من خارج المدينة الراغبين في باقة كاملة دون القلق بشأن التنظيم اللوجستي." data-lang-fa="هر یک از ۸ تور ما را با اقامت در تربینیه ترکیب کنید — ایده‌آل برای مهمانانی که از خارج شهر می‌آیند و بسته کاملی بدون دغدغه لجستیک می‌خواهند.">Kombinujte bilo koju od naših 8 tura sa
             noćenjem u Trebinju — pogodno za goste koji dolaze izvan grada
             i žele kompletan paket bez brige oko logistike.</p>
           <ul class="stay-features">
-            <li data-en="Choice of tour from our offer">Odabir ture iz naše ponude</li>
-            <li data-en="1 or more nights, as preferred">1 ili više noćenja po želji</li>
-            <li data-en="Package discount compared to booking separately">Popust na paket u odnosu na pojedinačnu cijenu</li>
+            <li data-en="Choice of tour from our offer" data-lang-de="Auswahl einer Tour aus unserem Angebot" data-lang-fr="Choix d'un circuit parmi notre offre" data-lang-ar="اختيار جولة من عروضنا" data-lang-fa="انتخاب یک تور از میان خدمات ما">Odabir ture iz naše ponude</li>
+            <li data-en="1 or more nights, as preferred" data-lang-de="1 oder mehr Nächte, nach Wunsch" data-lang-fr="1 nuit ou plus, selon vos préférences" data-lang-ar="ليلة واحدة أو أكثر، حسب الرغبة" data-lang-fa="یک شب یا بیشتر، بر اساس ترجیح شما">1 ili više noćenja po želji</li>
+            <li data-en="Package discount compared to booking separately" data-lang-de="Paketrabatt im Vergleich zur separaten Buchung" data-lang-fr="Réduction sur le forfait par rapport à une réservation séparée" data-lang-ar="خصم على الباقة مقارنة بالحجز المنفصل" data-lang-fa="تخفیف بسته در مقایسه با رزرو جداگانه">Popust na paket u odnosu na pojedinačnu cijenu</li>
           </ul>
-          <a href="#contact" class="btn btn-ghost" data-en="Ask about a package">Upit za paket</a>
+          <a href="#contact" class="btn btn-ghost" data-en="Ask about a package" data-lang-de="Nach einem Paket fragen" data-lang-fr="Demander un forfait" data-lang-ar="استفسر عن باقة" data-lang-fa="درباره بسته سوال کنید">Upit za paket</a>
         </div>
       </article>
 
       <article class="stay-card">
         <div class="stay-media" style="background-image:url('boat.jpg')">
-          <span class="tour-tag" data-en="For independent travellers">Za samostalne putnike</span>
+          <span class="tour-tag" data-en="For independent travellers" data-lang-de="Für unabhängige Reisende" data-lang-fr="Pour voyageurs indépendants" data-lang-ar="للمسافرين المستقلين" data-lang-fa="برای مسافران مستقل">Za samostalne putnike</span>
         </div>
         <div class="stay-body">
-          <h3 data-en="Accommodation only">Samo smještaj</h3>
-          <p data-en="You don't need a tour to stay with us — book accommodation independently, just like any other apartment or room.">Ne trebate tura da biste prenoćili kod nas —
+          <h3 data-en="Accommodation only" data-lang-de="Nur Unterkunft" data-lang-fr="Hébergement uniquement" data-lang-ar="الإقامة فقط" data-lang-fa="فقط اقامت">Samo smještaj</h3>
+          <p data-en="You don't need a tour to stay with us — book accommodation independently, just like any other apartment or room." data-lang-de="Sie brauchen keine Tour, um bei uns zu übernachten — buchen Sie eine Unterkunft unabhängig, wie jedes andere Apartment oder Zimmer." data-lang-fr="Vous n'avez pas besoin d'un circuit pour séjourner chez nous — réservez un hébergement de manière indépendante, comme tout autre appartement ou chambre." data-lang-ar="لا تحتاجون إلى جولة للإقامة معنا — احجزوا الإقامة بشكل مستقل، تمامًا مثل أي شقة أو غرفة أخرى." data-lang-fa="برای اقامت نزد ما نیازی به تور ندارید — اقامتگاه را به‌طور مستقل، مانند هر آپارتمان یا اتاق دیگری، رزرو کنید.">Ne trebate tura da biste prenoćili kod nas —
             smještaj rezervišete i samostalno, kao svaki drugi apartman ili sobu.</p>
           <ul class="stay-features">
-            <li data-en="Apartments and rooms in Trebinje and the surrounding area">Apartmani i sobe u Trebinju i okolini</li>
-            <li data-en="Flexible number of nights">Fleksibilan broj noćenja</li>
-            <li data-en="Book directly or through a partner (links below)">Rezervacija direktno ili preko partnera (linkovi ispod)</li>
+            <li data-en="Apartments and rooms in Trebinje and the surrounding area" data-lang-de="Apartments und Zimmer in Trebinje und Umgebung" data-lang-fr="Appartements et chambres à Trebinje et ses environs" data-lang-ar="شقق وغرف في تريبينيه والمناطق المحيطة" data-lang-fa="آپارتمان‌ها و اتاق‌ها در تربینیه و اطراف آن">Apartmani i sobe u Trebinju i okolini</li>
+            <li data-en="Flexible number of nights" data-lang-de="Flexible Anzahl an Nächten" data-lang-fr="Nombre de nuits flexible" data-lang-ar="عدد ليالٍ مرن" data-lang-fa="تعداد شب‌های انعطاف‌پذیر">Fleksibilan broj noćenja</li>
+            <li data-en="Book directly or through a partner (links below)" data-lang-de="Direkt oder über einen Partner buchen (Links unten)" data-lang-fr="Réservez directement ou via un partenaire (liens ci-dessous)" data-lang-ar="احجز مباشرة أو عبر أحد الشركاء (الروابط أدناه)" data-lang-fa="رزرو مستقیم یا از طریق همکاران (لینک‌ها در پایین)">Rezervacija direktno ili preko partnera (linkovi ispod)</li>
           </ul>
-          <a href="#contact" class="btn btn-ghost" data-en="Ask about accommodation">Upit za smještaj</a>
+          <a href="#contact" class="btn btn-ghost" data-en="Ask about accommodation" data-lang-de="Nach Unterkunft fragen" data-lang-fr="Demander un hébergement" data-lang-ar="استفسر عن الإقامة" data-lang-fa="درباره اقامت سوال کنید">Upit za smještaj</a>
+        </div>
+      </article>
+
+      <article class="stay-card">
+        <div class="stay-media" style="background-image:url('hero.jpg')">
+          <span class="tour-tag" data-en="Airport & city transfers" data-lang-de="Flughafen- & Stadttransfers" data-lang-fr="Transferts aéroport et ville" data-lang-ar="نقل من المطار والمدينة" data-lang-fa="ترانسفر فرودگاه و شهر">Prevoz iz drugih gradova</span>
+        </div>
+        <div class="stay-body">
+          <h3 data-en="Transport — transfers" data-lang-de="Transport — Transfers" data-lang-fr="Transport — transferts" data-lang-ar="النقل — تنقلات" data-lang-fa="حمل‌ونقل — ترانسفر">Prevoz — transferi</h3>
+          <p data-en="We organise transfers to Trebinje from nearby cities — making your arrival easy, wherever you're coming from." data-lang-de="Wir organisieren Transfers nach Trebinje aus nahegelegenen Städten — für eine einfache Anreise, egal von wo Sie kommen." data-lang-fr="Nous organisons des transferts vers Trebinje depuis les villes voisines — pour faciliter votre arrivée, d'où que vous veniez." data-lang-ar="ننظم النقل إلى تريبينيه من المدن القريبة — لتسهيل وصولكم أيًا كانت وجهتكم." data-lang-fa="ما ترانسفر به تربینیه را از شهرهای اطراف سازماندهی می‌کنیم — تا ورود شما را از هر جایی که می‌آیید آسان کنیم.">Organizujemo prevoz do Trebinja iz obližnjih gradova —
+            olakšavamo vam dolazak, bez obzira odakle krećete.</p>
+          <ul class="stay-features">
+            <li>Sarajevo</li>
+            <li>Dubrovnik</li>
+            <li>Podgorica</li>
+          </ul>
+          <div class="tour-price"><span class="price-soon" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span></div>
+          <a href="#contact" class="btn btn-ghost" data-en="Ask about transfer" data-lang-de="Nach Transfer fragen" data-lang-fr="Demander un transfert" data-lang-ar="استفسر عن النقل" data-lang-fa="درباره ترانسفر سوال کنید">Upit za prevoz</a>
         </div>
       </article>
     </div>
@@ -320,23 +366,55 @@
     -->
     <div class="partner-stays" id="partnerStays">
       <div class="partner-stay">
-        <span class="partner-name">Apartment Bridge <em data-en="(biker friendly)">(biker friendly)</em></span>
-        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+        <span class="partner-name">Smještaj Trebinje</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
       </div>
       <div class="partner-stay">
-        <span class="partner-name">Apartments Markovi Konaci <em data-en="(biker friendly)">(biker friendly)</em></span>
-        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+        <span class="partner-name">Apartman Lavanda</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Stara Smokva <em data-en="(2+1 studio apartment)" data-lang-de="(2+1 Studio-Apartment)" data-lang-fr="(studio 2+1)" data-lang-ar="(استوديو 2+1)" data-lang-fa="(استودیو ۲+۱)">(2+1 studio apartman)</em></span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Apartman Vujović</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name" data-en="Kisin Rural Tourism" data-lang-de="Ländlicher Tourismus Kisin" data-lang-fr="Tourisme rural Kisin" data-lang-ar="السياحة الريفية كيسين" data-lang-fa="گردشگری روستایی کیسین">Ruralni turizam Kisin</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">SL Industry Hotel</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Grad Sunca Resort</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Hotel Leotar</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Apartment Bridge <em data-en="(biker friendly)" data-lang-de="(motorradfreundlich)" data-lang-fr="(adapté aux motards)" data-lang-ar="(مناسب لراكبي الدراجات النارية)" data-lang-fa="(مناسب موتورسواران)">(biker friendly)</em></span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
+      </div>
+      <div class="partner-stay">
+        <span class="partner-name">Apartments Markovi Konaci <em data-en="(biker friendly)" data-lang-de="(motorradfreundlich)" data-lang-fr="(adapté aux motards)" data-lang-ar="(مناسب لراكبي الدراجات النارية)" data-lang-fa="(مناسب موتورسواران)">(biker friendly)</em></span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
       </div>
       <div class="partner-stay">
         <span class="partner-name">Apartmani HM</span>
-        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
       </div>
       <div class="partner-stay">
         <span class="partner-name">Rooms M2</span>
-        <span class="partner-price" data-en="Price on request">Cijena na upit</span>
+        <span class="partner-price" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span>
       </div>
     </div>
-    <p class="price-disclaimer" data-en="Prices shown are approximate — please always confirm the current price with us before booking.">Prikazane cijene su okvirne — molimo uvijek provjerite tačnu cijenu sa nama prije rezervacije.</p>
+    <p class="price-disclaimer" data-en="Prices shown are approximate — please always confirm the current price with us before booking." data-lang-de="Die angezeigten Preise sind ungefähre Angaben — bitte bestätigen Sie den aktuellen Preis immer bei uns vor der Buchung." data-lang-fr="Les prix indiqués sont approximatifs — veuillez toujours confirmer le prix actuel avec nous avant de réserver." data-lang-ar="الأسعار المعروضة تقريبية — يُرجى دائمًا تأكيد السعر الحالي معنا قبل الحجز." data-lang-fa="قیمت‌های نمایش‌داده‌شده تقریبی هستند — لطفاً همیشه قبل از رزرو، قیمت دقیق را با ما تأیید کنید.">Prikazane cijene su okvirne — molimo uvijek provjerite tačnu cijenu sa nama prije rezervacije.</p>
   </div>
 </section>
 
@@ -345,21 +423,22 @@
   <div class="container waypoint">
     <div class="route-coord" style="color:#8A867E">WAYPOINT 04 — GALERIJA</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="Gallery">Galerija</div>
-      <h2 data-en="Moments from the field">Trenuci sa terena</h2>
-      <p data-en="Replace these photos with real images from each tour for the best impression.">Fotografije zamijeni stvarnim slikama iz svake ture radi najboljeg utiska.</p>
+      <div class="eyebrow" data-en="Gallery" data-lang-de="Galerie" data-lang-fr="Galerie" data-lang-ar="المعرض" data-lang-fa="گالری">Galerija</div>
+      <h2 data-en="Moments from the field" data-lang-de="Momente von unterwegs" data-lang-fr="Moments capturés sur le terrain" data-lang-ar="لحظات من الميدان" data-lang-fa="لحظاتی از سفر">Trenuci sa terena</h2>
+      <p data-en="A look at our tours and moments from the field." data-lang-de="Ein Blick in unsere Touren und Momente aus der Praxis." data-lang-fr="Un aperçu de nos circuits et des moments capturés sur le terrain." data-lang-ar="لمحة عن جولاتنا ولحظات من الميدان." data-lang-fa="نگاهی به تورهای ما و لحظاتی از میدان.">Pogled na naše ture i trenutke sa terena.</p>
     </div>
 
     <div class="gallery-filters">
-      <button class="active" data-filter="all" data-en="All">Sve</button>
-      <button data-filter="hiking" data-en="Hiking">Planinarenje</button>
-      <button data-filter="kayak" data-en="Kayak">Kajak</button>
-      <button data-filter="moto" data-en="Motorcycle">Moto</button>
-      <button data-filter="enduro" data-en="Enduro">Enduro</button>
-      <button data-filter="boat" data-en="Boat">Barka</button>
-      <button data-filter="paintball" data-en="Paintball">Paintball</button>
-      <button data-filter="viaferrata" data-en="Via ferrata">Via ferrata</button>
-      <button data-filter="paragliding" data-en="Paragliding">Paragliding</button>
+      <button class="active" data-filter="all" data-en="All" data-lang-de="Alle" data-lang-fr="Tout" data-lang-ar="الكل" data-lang-fa="همه">Sve</button>
+      <button data-filter="hiking" data-en="Hiking" data-lang-de="Wandern" data-lang-fr="Randonnée" data-lang-ar="المشي لمسافات طويلة" data-lang-fa="کوهنوردی">Planinarenje</button>
+      <button data-filter="kayak" data-en="Kayak" data-lang-de="Kajak" data-lang-fr="Kayak" data-lang-ar="كاياك" data-lang-fa="کایاک">Kajak</button>
+      <button data-filter="moto" data-en="Motorcycle" data-lang-de="Motorrad" data-lang-fr="Moto" data-lang-ar="دراجة نارية" data-lang-fa="موتورسیکلت">Moto</button>
+      <button data-filter="enduro" data-en="Enduro" data-lang-de="Enduro" data-lang-fr="Enduro" data-lang-ar="إندورو" data-lang-fa="اندورو">Enduro</button>
+      <button data-filter="boat" data-en="Boat" data-lang-de="Boot" data-lang-fr="Bateau" data-lang-ar="قارب" data-lang-fa="قایق">Barka</button>
+      <button data-filter="paintball" data-en="Paintball" data-lang-de="Paintball" data-lang-fr="Paintball" data-lang-ar="بينتبول" data-lang-fa="پینت‌بال">Paintball</button>
+      <button data-filter="viaferrata" data-en="Via ferrata" data-lang-de="Klettersteig (Via Ferrata)" data-lang-fr="Via ferrata" data-lang-ar="فيا فيراتا" data-lang-fa="فیا فراتا">Via ferrata</button>
+      <button data-filter="paragliding" data-en="Paragliding" data-lang-de="Gleitschirmfliegen" data-lang-fr="Parapente" data-lang-ar="الطيران الشراعي" data-lang-fa="پاراگلایدینگ">Paragliding</button>
+      <button data-filter="skuteri" data-en="Scooters" data-lang-de="Roller" data-lang-fr="Scooters" data-lang-ar="دراجات نارية صغيرة" data-lang-fa="اسکوترها">Skuteri</button>
     </div>
 
     <div class="gallery-grid" id="galleryGrid">
@@ -380,43 +459,43 @@
   <div class="container waypoint">
     <div class="route-coord" style="color:#8A867E">WAYPOINT 05 — I JOŠ PONEŠTO</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="Also nearby">I u okolini</div>
-      <h2 data-en="Other things to experience">Ostalo što možete doživjeti</h2>
-      <p data-en="These aren't part of our regular tour offer, but we're happy to point you in the right direction.">Ovo nije dio naše redovne ponude tura, ali rado ćemo vas uputiti u pravom smjeru.</p>
+      <div class="eyebrow" data-en="Also nearby" data-lang-de="Auch in der Nähe" data-lang-fr="Aussi à proximité" data-lang-ar="أيضًا بالقرب" data-lang-fa="همچنین در این نزدیکی">I u okolini</div>
+      <h2 data-en="Other things to experience" data-lang-de="Weitere Erlebnisse" data-lang-fr="Autres expériences à vivre" data-lang-ar="أشياء أخرى يمكن تجربتها" data-lang-fa="تجربه‌های دیگر">Ostalo što možete doživjeti</h2>
+      <p data-en="These aren't part of our regular tour offer, but we're happy to point you in the right direction." data-lang-de="Diese sind nicht Teil unseres regulären Tourenangebots, aber wir weisen Ihnen gerne den richtigen Weg." data-lang-fr="Ceux-ci ne font pas partie de notre offre habituelle de circuits, mais nous serons ravis de vous orienter." data-lang-ar="هذه ليست جزءًا من عروض جولاتنا المعتادة، لكن يسعدنا توجيهكم في الاتجاه الصحيح." data-lang-fa="اینها بخشی از خدمات معمول تور ما نیستند، اما خوشحال می‌شویم شما را راهنمایی کنیم.">Ovo nije dio naše redovne ponude tura, ali rado ćemo vas uputiti u pravom smjeru.</p>
     </div>
 
     <div class="extras-grid">
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('vidikovac.jpg')"></div>
-        <span data-en="Sky Walk viewpoint">Sky Walk vidikovac</span>
+        <div class="extra-media" style="background-image:url('vidikovac.jpg')" role="img" aria-label="Sky Walk vidikovac Trebinje"></div>
+        <span data-en="Sky Walk viewpoint" data-lang-de="Sky-Walk-Aussichtspunkt" data-lang-fr="Point de vue Sky Walk" data-lang-ar="إطلالة سكاي ووك" data-lang-fa="چشم‌انداز اسکای واک">Sky Walk vidikovac</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('kayak.jpg')"></div>
-        <span data-en="Kayaking">Kajak</span>
+        <div class="extra-media" style="background-image:url('kayak.jpg')" role="img" aria-label="Kajak na rijeci Trebišnjici"></div>
+        <span data-en="Kayaking" data-lang-de="Kajakfahren" data-lang-fr="Kayak" data-lang-ar="التجديف بالكاياك" data-lang-fa="قایق‌رانی کایاک">Kajak</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('streljastvo.jpg')"></div>
-        <span data-en="Archery">Streličarstvo</span>
+        <div class="extra-media" style="background-image:url('streljastvo.jpg')" role="img" aria-label="Streličarstvo aktivnost"></div>
+        <span data-en="Archery" data-lang-de="Bogenschießen" data-lang-fr="Tir à l'arc" data-lang-ar="الرماية بالقوس" data-lang-fa="تیراندازی با کمان">Streličarstvo</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('konji.jpg')"></div>
-        <span data-en="Horseback riding">Konji</span>
+        <div class="extra-media" style="background-image:url('konji.jpg')" role="img" aria-label="Konji u prirodi Hercegovine"></div>
+        <span data-en="Horseback riding" data-lang-de="Reiten" data-lang-fr="Équitation" data-lang-ar="ركوب الخيل" data-lang-fa="اسب‌سواری">Konji</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('jeep.jpg')"></div>
-        <span data-en="Jeep safari">Jeep safari</span>
+        <div class="extra-media" style="background-image:url('jeep.jpg')" role="img" aria-label="Jeep safari kroz planine"></div>
+        <span data-en="Jeep safari" data-lang-de="Jeep-Safari" data-lang-fr="Safari en Jeep" data-lang-ar="رحلة جيب سفاري" data-lang-fa="سافاری با جیپ">Jeep safari</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('bicikli.jpg')"></div>
-        <span data-en="Bicycles">Bicikli</span>
+        <div class="extra-media" style="background-image:url('bicikli.jpg')" role="img" aria-label="Biciklizam kroz Hercegovinu"></div>
+        <span data-en="Bicycles" data-lang-de="Fahrräder" data-lang-fr="Vélos" data-lang-ar="الدراجات الهوائية" data-lang-fa="دوچرخه">Bicikli</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('vozic.jpg')"></div>
-        <span data-en="Tourist train">Turistički vozić</span>
+        <div class="extra-media" style="background-image:url('vozic.jpg')" role="img" aria-label="Turistički vozić u Trebinju"></div>
+        <span data-en="Tourist train" data-lang-de="Touristenbahn" data-lang-fr="Petit train touristique" data-lang-ar="القطار السياحي" data-lang-fa="قطار توریستی">Turistički vozić</span>
       </div>
       <div class="extra-item">
-        <div class="extra-media" style="background-image:url('zipline.jpg')"></div>
-        <span data-en="Zipline">Zipline</span>
+        <div class="extra-media" style="background-image:url('zipline.jpg')" role="img" aria-label="Zipline iznad kanjona"></div>
+        <span data-en="Zipline" data-lang-de="Zipline" data-lang-fr="Tyrolienne" data-lang-ar="زيبلاين" data-lang-fa="زیپ‌لاین">Zipline</span>
       </div>
     </div>
   </div>
@@ -427,36 +506,36 @@
   <div class="container waypoint">
     <div class="route-coord">WAYPOINT 06 — ISKUSTVA GOSTIJU</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="Reviews">Recenzije</div>
-      <h2 data-en="What our guests say">Šta kažu naši gosti</h2>
+      <div class="eyebrow" data-en="Reviews" data-lang-de="Bewertungen" data-lang-fr="Avis" data-lang-ar="التقييمات" data-lang-fa="نظرات">Recenzije</div>
+      <h2 data-en="What our guests say" data-lang-de="Was unsere Gäste sagen" data-lang-fr="Ce que disent nos clients" data-lang-ar="ماذا يقول ضيوفنا" data-lang-fa="مهمانان ما چه می‌گویند">Šta kažu naši gosti</h2>
     </div>
 
     <div class="reviews-track">
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p data-en="“An unforgettable kayak trip, our guide was extremely professional and patient.”">"Nezaboravna vožnja kajakom, vodič je bio izuzetno
+        <p data-en="“An unforgettable kayak trip, our guide was extremely professional and patient.”" data-lang-de="„Ein unvergesslicher Kajakausflug, unser Guide war äußerst professionell und geduldig.&quot;" data-lang-fr="« Une sortie en kayak inoubliable, notre guide était extrêmement professionnel et patient. »" data-lang-ar="&quot;رحلة كاياك لا تُنسى، كان مرشدنا محترفًا وصبورًا للغاية.&quot;" data-lang-fa="«یک سفر کایاک فراموش‌نشدنی، راهنمای ما بسیار حرفه‌ای و صبور بود.»">"Nezaboravna vožnja kajakom, vodič je bio izuzetno
           profesionalan i strpljiv."</p>
         <div class="reviewer">
           <div class="avatar"></div>
-          <div><b>Hannah Weber</b><span data-en="Germany">Njemačka</span></div>
+          <div><b>Hannah Weber</b><span data-en="Germany" data-lang-de="Deutschland" data-lang-fr="Allemagne" data-lang-ar="ألمانيا" data-lang-fa="آلمان">Njemačka</span></div>
         </div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p data-en="“The via ferrata tour was the highlight of our trip through the Balkans. We felt completely safe.”">"Via ferrata tura je bila vrhunac našeg putovanja
+        <p data-en="“The via ferrata tour was the highlight of our trip through the Balkans. We felt completely safe.”" data-lang-de="„Die Klettersteig-Tour war der Höhepunkt unserer Balkanreise. Wir fühlten uns vollkommen sicher.&quot;" data-lang-fr="« Le circuit via ferrata a été le point culminant de notre voyage dans les Balkans. Nous nous sommes sentis en parfaite sécurité. »" data-lang-ar="&quot;كانت جولة فيا فيراتا ذروة رحلتنا عبر البلقان. شعرنا بالأمان التام.&quot;" data-lang-fa="«تور فیا فراتا اوج سفر ما در بالکان بود. کاملاً احساس امنیت کردیم.»">"Via ferrata tura je bila vrhunac našeg putovanja
           kroz Balkan. Osjećali smo se potpuno sigurno."</p>
         <div class="reviewer">
           <div class="avatar"></div>
-          <div><b>Ivan Horvat</b><span data-en="Croatia">Hrvatska</span></div>
+          <div><b>Ivan Horvat</b><span data-en="Croatia" data-lang-de="Kroatien" data-lang-fr="Croatie" data-lang-ar="كرواتيا" data-lang-fa="کرواسی">Hrvatska</span></div>
         </div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p data-en="“The gravel motorcycle tour was an adventure to remember — top-level organisation.”">"Moto tura kroz makadam je bila avantura za
+        <p data-en="“The gravel motorcycle tour was an adventure to remember — top-level organisation.”" data-lang-de="„Die Schotterpisten-Motorradtour war ein unvergessliches Abenteuer — Organisation auf höchstem Niveau.&quot;" data-lang-fr="« Le circuit moto sur route de gravier fut une aventure mémorable — organisation de premier ordre. »" data-lang-ar="&quot;كانت جولة الدراجة النارية على الطريق الترابي مغامرة لا تُنسى — تنظيم على أعلى مستوى.&quot;" data-lang-fa="«تور موتورسواری در جاده شنی ماجراجویی به‌یادماندنی بود — سازماندهی در سطح بالا.»">"Moto tura kroz makadam je bila avantura za
           pamćenje — organizacija na visokom nivou."</p>
         <div class="reviewer">
           <div class="avatar"></div>
-          <div><b>Nikola Jovanović</b><span data-en="Serbia">Srbija</span></div>
+          <div><b>Nikola Jovanović</b><span data-en="Serbia" data-lang-de="Serbien" data-lang-fr="Serbie" data-lang-ar="صربيا" data-lang-fa="صربستان">Srbija</span></div>
         </div>
       </div>
     </div>
@@ -469,40 +548,40 @@
     <div class="route-coord">WAYPOINT 07 — ČESTA PITANJA</div>
     <div class="section-head">
       <div class="eyebrow">FAQ</div>
-      <h2 data-en="Before we start">Prije nego krenemo</h2>
+      <h2 data-en="Before we start" data-lang-de="Bevor wir starten" data-lang-fr="Avant de commencer" data-lang-ar="قبل أن نبدأ" data-lang-fa="پیش از شروع">Prije nego krenemo</h2>
     </div>
 
     <div class="faq-list" id="faqList">
       <div class="faq-item">
-        <div class="faq-q"><span data-en="What should I bring on a tour?">Šta trebate ponijeti na turu?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p data-en="Comfortable clothing and footwear appropriate for the activity, water and a sun hat. We provide any specific equipment (helmets, life vests, climbing gear).">Udobnu odjeću i obuću prema
+        <div class="faq-q"><span data-en="What should I bring on a tour?" data-lang-de="Was sollte ich für eine Tour mitbringen?" data-lang-fr="Que dois-je apporter pour une excursion ?" data-lang-ar="ماذا يجب أن أحضر معي في الجولة؟" data-lang-fa="برای تور چه چیزی باید همراه داشته باشم؟">Šta trebate ponijeti na turu?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Comfortable clothing and footwear appropriate for the activity, water and a sun hat. We provide any specific equipment (helmets, life vests, climbing gear)." data-lang-de="Bequeme Kleidung und für die Aktivität geeignetes Schuhwerk, Wasser und einen Sonnenhut. Spezielle Ausrüstung (Helme, Schwimmwesten, Kletterausrüstung) stellen wir zur Verfügung." data-lang-fr="Des vêtements confortables et des chaussures adaptées à l'activité, de l'eau et un chapeau de soleil. Nous fournissons tout équipement spécifique (casques, gilets de sauvetage, matériel d'escalade)." data-lang-ar="ملابس وأحذية مريحة مناسبة للنشاط، والماء، وقبعة شمسية. نوفر أي معدات خاصة (خوذات، سترات نجاة، معدات تسلق)." data-lang-fa="لباس و کفش راحت متناسب با فعالیت، آب و کلاه آفتابی. هرگونه تجهیزات خاص (کلاه ایمنی، جلیقه نجات، وسایل صخره‌نوردی) را ما تهیه می‌کنیم.">Udobnu odjeću i obuću prema
           aktivnosti, vodu i kapu za sunce. Specifičnu opremu (kacige, prsluke,
           penjačku opremu) obezbjeđujemo mi.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span data-en="Is prior experience required?">Da li je potrebno prethodno iskustvo?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p data-en="It depends on the tour — hiking, kayaking and the boat ride are suitable for beginners, while enduro, paragliding and via ferrata require some prior knowledge or fitness.">Zavisi od ture — planinarenje,
+        <div class="faq-q"><span data-en="Is prior experience required?" data-lang-de="Ist Vorerfahrung erforderlich?" data-lang-fr="Une expérience préalable est-elle requise ?" data-lang-ar="هل تلزم خبرة سابقة؟" data-lang-fa="آیا تجربه قبلی لازم است؟">Da li je potrebno prethodno iskustvo?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="It depends on the tour — hiking, kayaking and the boat ride are suitable for beginners, while enduro, paragliding and via ferrata require some prior knowledge or fitness." data-lang-de="Das hängt von der Tour ab — Wandern, Kajakfahren und die Bootsfahrt eignen sich für Anfänger, während Enduro, Paragleiten und Klettersteig etwas Vorwissen oder Fitness erfordern." data-lang-fr="Cela dépend du circuit — la randonnée, le kayak et la balade en bateau conviennent aux débutants, tandis que l'enduro, le parapente et la via ferrata nécessitent quelques connaissances préalables ou une bonne condition physique." data-lang-ar="يعتمد ذلك على الجولة — المشي لمسافات طويلة والكاياك ورحلة القارب مناسبة للمبتدئين، بينما يتطلب الإندورو والطيران الشراعي وفيا فيراتا بعض المعرفة المسبقة أو اللياقة البدنية." data-lang-fa="این به نوع تور بستگی دارد — کوهنوردی، کایاک و قایق‌سواری برای مبتدیان مناسب است، در حالی که اندورو، پاراگلایدینگ و فیا فراتا نیاز به دانش قبلی یا آمادگی جسمانی دارند.">Zavisi od ture — planinarenje,
           kajak i vožnja barkom su pogodni za početnike, dok enduro, paragliding i via ferrata
           zahtijevaju osnovno predznanje ili kondiciju.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span data-en="How does payment work?">Kako se vrši plaćanje?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p data-en="Payment can be made in cash on the day of the tour, or in advance by bank transfer after your booking is confirmed.">Plaćanje je moguće gotovinom
+        <div class="faq-q"><span data-en="How does payment work?" data-lang-de="Wie funktioniert die Bezahlung?" data-lang-fr="Comment fonctionne le paiement ?" data-lang-ar="كيف تتم عملية الدفع؟" data-lang-fa="پرداخت چگونه انجام می‌شود؟">Kako se vrši plaćanje?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Payment can be made in cash on the day of the tour, or in advance by bank transfer after your booking is confirmed." data-lang-de="Die Zahlung kann bar am Tag der Tour oder im Voraus per Banküberweisung nach Bestätigung Ihrer Buchung erfolgen." data-lang-fr="Le paiement peut être effectué en espèces le jour du circuit, ou à l'avance par virement bancaire après confirmation de votre réservation." data-lang-ar="يمكن الدفع نقدًا في يوم الجولة، أو مقدمًا عن طريق التحويل المصرفي بعد تأكيد الحجز." data-lang-fa="پرداخت می‌تواند به‌صورت نقدی در روز تور یا از پیش از طریق انتقال بانکی پس از تأیید رزرو انجام شود.">Plaćanje je moguće gotovinom
           na dan ture ili unaprijed bankovnom uplatom nakon potvrde rezervacije.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span data-en="What is the cancellation policy?">Koja je politika otkazivanja?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p data-en="Free cancellation up to 48h before the scheduled time. Later cancellations are subject to a partial charge.">Besplatno otkazivanje do 48h
+        <div class="faq-q"><span data-en="What is the cancellation policy?" data-lang-de="Wie lautet die Stornierungsrichtlinie?" data-lang-fr="Quelle est la politique d'annulation ?" data-lang-ar="ما هي سياسة الإلغاء؟" data-lang-fa="سیاست لغو رزرو چیست؟">Koja je politika otkazivanja?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Free cancellation up to 48h before the scheduled time. Later cancellations are subject to a partial charge." data-lang-de="Kostenlose Stornierung bis 48 Stunden vor dem geplanten Termin. Spätere Stornierungen unterliegen einer Teilgebühr." data-lang-fr="Annulation gratuite jusqu'à 48h avant l'horaire prévu. Les annulations tardives entraînent des frais partiels." data-lang-ar="إلغاء مجاني حتى 48 ساعة قبل الموعد المحدد. الإلغاءات المتأخرة تخضع لرسوم جزئية." data-lang-fa="لغو رایگان تا ۴۸ ساعت قبل از زمان مقرر. لغوهای دیرتر مشمول هزینه جزئی می‌شوند.">Besplatno otkazivanje do 48h
           prije termina. Kasnija otkazivanja podliježu djelimičnoj naplati.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span data-en="Is transport included?">Da li je uključen transport?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p data-en="For tours starting outside Trebinje centre, we provide transport from an agreed location.">Za ture koje kreću izvan
+        <div class="faq-q"><span data-en="Is transport included?" data-lang-de="Ist der Transport inbegriffen?" data-lang-fr="Le transport est-il inclus ?" data-lang-ar="هل يشمل ذلك وسيلة النقل؟" data-lang-fa="آیا وسیله نقلیه شامل می‌شود؟">Da li je uključen transport?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="For tours starting outside Trebinje centre, we provide transport from an agreed location." data-lang-de="Für Touren, die außerhalb des Zentrums von Trebinje starten, organisieren wir den Transport von einem vereinbarten Ort." data-lang-fr="Pour les circuits débutant en dehors du centre de Trebinje, nous assurons le transport depuis un lieu convenu." data-lang-ar="بالنسبة للجولات التي تبدأ خارج وسط تريبينيه، نوفر النقل من موقع متفق عليه." data-lang-fa="برای تورهایی که خارج از مرکز تربینیه شروع می‌شوند، وسیله نقلیه از مکانی توافق‌شده فراهم می‌کنیم.">Za ture koje kreću izvan
           centra Trebinja obezbjeđujemo transport od dogovorene lokacije.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q"><span data-en="Do you offer accommodation?">Da li nudite smještaj?</span><span class="plus">+</span></div>
-        <div class="faq-a"><p data-en="Yes — you can combine any tour with a stay, or book accommodation only, without a tour. See the “Accommodation” section above or contact us directly.">Da — možete kombinovati
+        <div class="faq-q"><span data-en="Do you offer accommodation?" data-lang-de="Bieten Sie auch Unterkünfte an?" data-lang-fr="Proposez-vous des hébergements ?" data-lang-ar="هل تقدمون خدمة الإقامة؟" data-lang-fa="آیا اقامتگاه هم ارائه می‌دهید؟">Da li nudite smještaj?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p data-en="Yes — you can combine any tour with a stay, or book accommodation only, without a tour. See the “Accommodation” section above or contact us directly." data-lang-de="Ja — Sie können jede Tour mit einem Aufenthalt kombinieren oder nur eine Unterkunft ohne Tour buchen. Siehe den Abschnitt „Unterkunft&quot; oben oder kontaktieren Sie uns direkt." data-lang-fr="Oui — vous pouvez combiner n'importe quel circuit avec un séjour, ou réserver uniquement l'hébergement sans circuit. Voir la section « Hébergement » ci-dessus ou contactez-nous directement." data-lang-ar="نعم — يمكنكم الجمع بين أي جولة وإقامة، أو حجز الإقامة فقط دون جولة. راجعوا قسم &quot;الإقامة&quot; أعلاه أو تواصلوا معنا مباشرة." data-lang-fa="بله — می‌توانید هر توری را با اقامت ترکیب کنید یا فقط اقامتگاه را بدون تور رزرو کنید. به بخش «اقامت» در بالا مراجعه کنید یا مستقیماً با ما تماس بگیرید.">Da — možete kombinovati
           bilo koju turu sa noćenjem, ili rezervisati samo smještaj bez ture.
           Pogledajte sekciju "Smještaj" iznad ili nas kontaktirajte direktno.</p></div>
       </div>
@@ -515,9 +594,9 @@
   <div class="container waypoint">
     <div class="route-coord" style="color:#8FB4B6">WAYPOINT 08 — KONTAKT</div>
     <div class="section-head">
-      <div class="eyebrow" data-en="Contact">Kontakt</div>
-      <h2 data-en="Let's plan your adventure">Isplanirajmo vašu avanturu</h2>
-      <p data-en="Send us an inquiry and we'll reply within 24h.">Pošaljite upit i javljamo se u roku od 24h.</p>
+      <div class="eyebrow" data-en="Contact" data-lang-de="Kontakt" data-lang-fr="Contact" data-lang-ar="تواصل" data-lang-fa="تماس">Kontakt</div>
+      <h2 data-en="Let's plan your adventure" data-lang-de="Planen wir Ihr Abenteuer" data-lang-fr="Planifions votre aventure" data-lang-ar="لنخطط لمغامرتكم" data-lang-fa="بیایید ماجراجویی شما را برنامه‌ریزی کنیم">Isplanirajmo vašu avanturu</h2>
+      <p data-en="Send us an inquiry and we'll reply within 24h." data-lang-de="Senden Sie uns eine Anfrage und wir antworten innerhalb von 24 Stunden." data-lang-fr="Envoyez-nous une demande et nous répondrons sous 24h." data-lang-ar="أرسلوا لنا استفسارًا وسنرد خلال 24 ساعة." data-lang-fa="درخواست خود را برای ما ارسال کنید و ما ظرف ۲۴ ساعت پاسخ می‌دهیم.">Pošaljite upit i javljamo se u roku od 24h.</p>
     </div>
 
     <div class="contact-grid">
@@ -525,7 +604,7 @@
         <!-- Forma otvara korisnikov email program sa popunjenom porukom ka herzroutes@gmail.com -->
         <form action="mailto:herzroutes@gmail.com" method="POST" enctype="text/plain">
           <div class="form-field">
-            <label for="name" data-en="Full name">Ime i prezime</label>
+            <label for="name" data-en="Full name" data-lang-de="Vollständiger Name" data-lang-fr="Nom complet" data-lang-ar="الاسم الكامل" data-lang-fa="نام و نام خانوادگی">Ime i prezime</label>
             <input type="text" id="name" name="name" placeholder="Vaše ime" data-en-placeholder="Your name" required>
           </div>
           <div class="form-field">
@@ -533,56 +612,83 @@
             <input type="email" id="email" name="email" placeholder="vas@email.com" required>
           </div>
           <div class="form-field">
-            <label for="phone" data-en="Phone">Telefon</label>
+            <label for="phone" data-en="Phone" data-lang-de="Telefon" data-lang-fr="Téléphone" data-lang-ar="الهاتف" data-lang-fa="تلفن">Telefon</label>
             <input type="tel" id="phone" name="phone" placeholder="+387 6X XXX XXX">
           </div>
           <div class="form-field">
-            <label for="tour" data-en="Choose a tour">Odaberi turu</label>
+            <label for="tour" data-en="Choose a tour" data-lang-de="Tour auswählen" data-lang-fr="Choisissez un circuit" data-lang-ar="اختر جولة" data-lang-fa="یک تور انتخاب کنید">Odaberi turu</label>
             <select id="tour" name="tour">
-              <option data-en="Hiking & viewpoints">Planinarenje &amp; vidikovci</option>
-              <option data-en="Motorcycle tours — gravel roads">Moto ture — makadam</option>
-              <option data-en="Enduro adventure">Enduro avantura</option>
-              <option data-en="Boat ride">Vožnja barkom</option>
-              <option data-en="Forest paintball">Paintball u šumi</option>
+              <option data-en="Hiking & viewpoints" data-lang-de="Wandern &amp; Aussichtspunkte" data-lang-fr="Randonnée &amp; points de vue" data-lang-ar="المشي وإطلالات بانورامية" data-lang-fa="کوهنوردی و چشم‌اندازها">Planinarenje &amp; vidikovci</option>
+              <option data-en="Motorcycle tours — gravel roads" data-lang-de="Motorradtouren — Schotterpisten" data-lang-fr="Tours en moto — routes de gravier" data-lang-ar="جولات الدراجات النارية — طرق ترابية" data-lang-fa="تور موتورسواری — جاده‌های شنی">Moto ture — makadam</option>
+              <option data-en="Enduro adventure" data-lang-de="Enduro-Abenteuer" data-lang-fr="Aventure enduro" data-lang-ar="مغامرة إندورو" data-lang-fa="ماجراجویی اندورو">Enduro avantura</option>
+              <option data-en="Boat ride" data-lang-de="Bootsfahrt" data-lang-fr="Balade en bateau" data-lang-ar="رحلة بالقارب" data-lang-fa="قایق‌سواری">Vožnja barkom</option>
+              <option data-en="Forest paintball" data-lang-de="Wald-Paintball" data-lang-fr="Paintball en forêt" data-lang-ar="بينتبول في الغابة" data-lang-fa="پینت‌بال جنگلی">Paintball u šumi</option>
               <option>Via ferrata</option>
               <option>Paragliding</option>
-              <option data-en="Accommodation only, no tour">Samo smještaj, bez ture</option>
-              <option data-en="Not sure — general question">Nisam siguran/na — pitanje</option>
+              <option data-en="Scooter rental" data-lang-de="Rollerverleih" data-lang-fr="Location de scooter" data-lang-ar="تأجير الدراجات النارية الصغيرة" data-lang-fa="اجاره اسکوتر">Iznajmljivanje skutera</option>
+              <option data-en="Transport — transfers" data-lang-de="Transport — Transfers" data-lang-fr="Transport — transferts" data-lang-ar="النقل — تنقلات" data-lang-fa="حمل‌ونقل — ترانسفر">Prevoz — transferi</option>
+              <option data-en="Accommodation only, no tour" data-lang-de="Nur Unterkunft, keine Tour" data-lang-fr="Hébergement uniquement, sans circuit" data-lang-ar="الإقامة فقط، بدون جولة" data-lang-fa="فقط اقامت، بدون تور">Samo smještaj, bez ture</option>
+              <option data-en="Not sure — general question" data-lang-de="Nicht sicher — allgemeine Frage" data-lang-fr="Pas sûr — question générale" data-lang-ar="غير متأكد — سؤال عام" data-lang-fa="مطمئن نیستم — سوال عمومی">Nisam siguran/na — pitanje</option>
             </select>
           </div>
           <div class="form-field form-field-checkbox">
             <label class="checkbox-label">
               <input type="checkbox" id="needsStay" name="needs_accommodation">
-              <span data-en="I also need accommodation for this tour">Treba mi i smještaj uz ovu turu</span>
+              <span data-en="I also need accommodation for this tour" data-lang-de="Ich benötige auch eine Unterkunft für diese Tour" data-lang-fr="J'ai aussi besoin d'un hébergement pour ce circuit" data-lang-ar="أحتاج أيضًا إلى إقامة لهذه الجولة" data-lang-fa="برای این تور به اقامتگاه هم نیاز دارم">Treba mi i smještaj uz ovu turu</span>
             </label>
           </div>
           <div class="form-field" id="stayField" style="display:none;">
-            <label for="accommodation" data-en="Preferred accommodation">Željeni smještaj</label>
+            <label for="accommodation" data-en="Preferred accommodation (by name)" data-lang-de="Bevorzugte Unterkunft (nach Name)" data-lang-fr="Hébergement préféré (par nom)" data-lang-ar="الإقامة المفضلة (بالاسم)" data-lang-fa="اقامتگاه ترجیحی (با نام)">Željeni smještaj (po nazivu)</label>
             <select id="accommodation" name="accommodation">
-              <option data-en="No preference — suggest something">Nemam preferencu — predložite vi</option>
+              <option data-en="No preference — suggest something" data-lang-de="Keine Präferenz — schlagen Sie etwas vor" data-lang-fr="Aucune préférence — proposez-nous quelque chose" data-lang-ar="لا تفضيل — اقترحوا شيئًا" data-lang-fa="ترجیحی ندارم — پیشنهاد بدهید">Nemam preferencu — predložite vi</option>
+              <option>Smještaj Trebinje</option>
+              <option>Apartman Lavanda</option>
+              <option>Stara Smokva</option>
+              <option>Apartman Vujović</option>
+              <option data-en="Kisin Rural Tourism" data-lang-de="Ländlicher Tourismus Kisin" data-lang-fr="Tourisme rural Kisin" data-lang-ar="السياحة الريفية كيسين" data-lang-fa="گردشگری روستایی کیسین">Ruralni turizam Kisin</option>
+              <option>SL Industry Hotel</option>
+              <option>Grad Sunca Resort</option>
+              <option>Hotel Leotar</option>
               <option>Apartment Bridge</option>
               <option>Apartments Markovi Konaci</option>
               <option>Apartmani HM</option>
               <option>Rooms M2</option>
             </select>
+
+            <div class="stay-preference-row">
+              <div>
+                <label for="budgetMin" data-en="Or: budget per night (€)" data-lang-de="Oder: Budget pro Nacht (€)" data-lang-fr="Ou : budget par nuit (€)" data-lang-ar="أو: الميزانية لكل ليلة (€)" data-lang-fa="یا: بودجه به ازای هر شب (€)">Ili: budžet po noći (€)</label>
+                <div class="budget-inputs">
+                  <input type="number" id="budgetMin" name="budget_min" placeholder="od" min="0" data-en-placeholder="from">
+                  <span>–</span>
+                  <input type="number" id="budgetMax" name="budget_max" placeholder="do" min="0" data-en-placeholder="to">
+                </div>
+              </div>
+              <div>
+                <label for="roomsNeeded" data-en="Rooms needed" data-lang-de="Benötigte Zimmer" data-lang-fr="Chambres nécessaires" data-lang-ar="عدد الغرف المطلوبة" data-lang-fa="تعداد اتاق‌های مورد نیاز">Broj soba</label>
+                <input type="number" id="roomsNeeded" name="rooms_needed" placeholder="npr. 2" min="1" data-en-placeholder="e.g. 2">
+              </div>
+            </div>
           </div>
           <div class="form-field">
-            <label for="message" data-en="Message">Poruka</label>
+            <label for="message" data-en="Message" data-lang-de="Nachricht" data-lang-fr="Message" data-lang-ar="الرسالة" data-lang-fa="پیام">Poruka</label>
             <textarea id="message" name="message" placeholder="Recite nam više o vašoj grupi i željenom terminu..." data-en-placeholder="Tell us more about your group and preferred date..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" data-en="Send inquiry">Pošalji upit</button>
+          <button type="submit" class="btn btn-primary" data-en="Send inquiry" data-lang-de="Anfrage senden" data-lang-fr="Envoyer la demande" data-lang-ar="إرسال الاستفسار" data-lang-fa="ارسال درخواست">Pošalji upit</button>
         </form>
       </div>
 
       <div>
         <ul class="contact-info-list">
-          <li>📍 <span data-en="Trebinje, Bosnia and Herzegovina">Trebinje, Bosna i Hercegovina</span></li>
+          <li>📍 <span data-en="Trebinje, Bosnia and Herzegovina" data-lang-de="Trebinje, Bosnien und Herzegowina" data-lang-fr="Trebinje, Bosnie-Herzégovine" data-lang-ar="تريبينيه، البوسنة والهرسك" data-lang-fa="تربینیه، بوسنی و هرزگوین">Trebinje, Bosna i Hercegovina</span></li>
           <li>✉️ herzroutes@gmail.com</li>
+          <li>📞 <a href="tel:+38764449915" style="color:inherit;">+387 64 44 99 115</a></li>
         </ul>
 
         <div class="social-row">
           <a href="https://instagram.com/herz_routes_trebinje" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
           <a href="https://facebook.com/HerzRoutes" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+          <a href="https://youtube.com/@herzroutes98" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
         </div>
 
         <div class="map-embed">
@@ -604,37 +710,38 @@
 
       <div class="footer-links">
         <div class="footer-col">
-          <h5 data-en="Navigation">Navigacija</h5>
-          <a href="#home" data-en="Home">Početna</a>
-          <a href="#about" data-en="About">O nama</a>
-          <a href="#tours" data-en="Tours">Ture</a>
-          <a href="#stay" data-en="Stay">Smještaj</a>
-          <a href="#gallery" data-en="Gallery">Galerija</a>
-          <a href="#contact" data-en="Contact">Kontakt</a>
+          <h5 data-en="Navigation" data-lang-de="Navigation" data-lang-fr="Navigation" data-lang-ar="التنقل" data-lang-fa="ناوبری">Navigacija</h5>
+          <a href="#home" data-en="Home" data-lang-de="Startseite" data-lang-fr="Accueil" data-lang-ar="الرئيسية" data-lang-fa="خانه">Početna</a>
+          <a href="#about" data-en="About" data-lang-de="Über uns" data-lang-fr="À propos" data-lang-ar="من نحن" data-lang-fa="درباره ما">O nama</a>
+          <a href="#tours" data-en="Tours" data-lang-de="Touren" data-lang-fr="Circuits" data-lang-ar="الجولات" data-lang-fa="تورها">Ture</a>
+          <a href="#stay" data-en="Stay" data-lang-de="Unterkunft" data-lang-fr="Hébergement" data-lang-ar="الإقامة" data-lang-fa="اقامت">Smještaj</a>
+          <a href="#gallery" data-en="Gallery" data-lang-de="Galerie" data-lang-fr="Galerie" data-lang-ar="المعرض" data-lang-fa="گالری">Galerija</a>
+          <a href="#contact" data-en="Contact" data-lang-de="Kontakt" data-lang-fr="Contact" data-lang-ar="تواصل" data-lang-fa="تماس">Kontakt</a>
         </div>
         <div class="footer-col">
-          <h5 data-en="Tours">Ture</h5>
-          <a href="#tours" data-en="Hiking">Planinarenje</a>
-          <a href="#tours" data-en="Kayak">Kajak</a>
-          <a href="#tours" data-en="Motorcycle & Enduro">Moto &amp; Enduro</a>
+          <h5 data-en="Tours" data-lang-de="Touren" data-lang-fr="Circuits" data-lang-ar="الجولات" data-lang-fa="تورها">Ture</h5>
+          <a href="#tours" data-en="Hiking" data-lang-de="Wandern" data-lang-fr="Randonnée" data-lang-ar="المشي لمسافات طويلة" data-lang-fa="کوهنوردی">Planinarenje</a>
+          <a href="#tours" data-en="Kayak" data-lang-de="Kajak" data-lang-fr="Kayak" data-lang-ar="كاياك" data-lang-fa="کایاک">Kajak</a>
+          <a href="#tours" data-en="Motorcycle & Enduro" data-lang-de="Motorrad &amp; Enduro" data-lang-fr="Moto &amp; Enduro" data-lang-ar="دراجة نارية وإندورو" data-lang-fa="موتورسیکلت و اندورو">Moto &amp; Enduro</a>
           <a href="#tours">Via ferrata</a>
           <a href="#tours">Paragliding</a>
         </div>
         <div class="footer-col">
-          <h5 data-en="Legal">Pravno</h5>
-          <a href="#" data-en="Terms of use">Uslovi korištenja</a>
-          <a href="#" data-en="Privacy policy">Politika privatnosti</a>
+          <h5 data-en="Legal" data-lang-de="Rechtliches" data-lang-fr="Mentions légales" data-lang-ar="قانوني" data-lang-fa="حقوقی">Pravno</h5>
+          <a href="#" data-en="Terms of use" data-lang-de="Nutzungsbedingungen" data-lang-fr="Conditions d'utilisation" data-lang-ar="شروط الاستخدام" data-lang-fa="شرایط استفاده">Uslovi korištenja</a>
+          <a href="#" data-en="Privacy policy" data-lang-de="Datenschutzrichtlinie" data-lang-fr="Politique de confidentialité" data-lang-ar="سياسة الخصوصية" data-lang-fa="سیاست حریم خصوصی">Politika privatnosti</a>
         </div>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <span data-en="© 2026 Herz Routes Trebinje. All rights reserved.">© 2026 Herz Routes Trebinje. Sva prava zadržana.</span>
-      <span data-en="Made with ♥ in Herzegovina">Made with ♥ in Herzegovina</span>
+      <span data-en="© 2026 Herz Routes Trebinje. All rights reserved." data-lang-de="© 2026 Herz Routes Trebinje. Alle Rechte vorbehalten." data-lang-fr="© 2026 Herz Routes Trebinje. Tous droits réservés." data-lang-ar="© 2026 Herz Routes Trebinje. جميع الحقوق محفوظة." data-lang-fa="© ۲۰۲۶ هرز روتس تربینیه. تمامی حقوق محفوظ است.">© 2026 Herz Routes Trebinje. Sva prava zadržana.</span>
+      <span data-en="Made with ♥ in Herzegovina" data-lang-de="Gemacht mit ♥ in der Herzegowina" data-lang-fr="Fait avec ♥ en Herzégovine" data-lang-ar="صُنع بـ ♥ في الهرسك" data-lang-fa="ساخته‌شده با ♥ در هرزگوین">Made with ♥ in Herzegovina</span>
     </div>
   </div>
 </footer>
 
+<a href="https://wa.me/38764449915" class="floating-whatsapp" aria-label="WhatsApp kontakt" target="_blank" rel="noopener">💬</a>
 <button class="back-to-top" id="backToTop" aria-label="Nazad na vrh">↑</button>
 
 <script src="script.js"></script>
