@@ -28,7 +28,7 @@
       </span>
     </a>
 
-    <nav class="nav-links">
+    <nav class="nav-links" id="siteNav">
       <a href="#home" data-en="Home" data-lang-de="Startseite" data-lang-fr="Accueil" data-lang-ar="الرئيسية" data-lang-fa="خانه">Početna</a>
       <a href="#about" data-en="About" data-lang-de="Über uns" data-lang-fr="À propos" data-lang-ar="من نحن" data-lang-fa="درباره ما">O nama</a>
       <a href="#tours" data-en="Tours" data-lang-de="Touren" data-lang-fr="Circuits" data-lang-ar="الجولات" data-lang-fa="تورها">Ture</a>
@@ -36,6 +36,7 @@
       <a href="#gallery" data-en="Gallery" data-lang-de="Galerie" data-lang-fr="Galerie" data-lang-ar="المعرض" data-lang-fa="گالری">Galerija</a>
       <a href="#reviews" data-en="Reviews" data-lang-de="Bewertungen" data-lang-fr="Avis" data-lang-ar="التقييمات" data-lang-fa="نظرات">Recenzije</a>
       <a href="#contact" data-en="Contact" data-lang-de="Kontakt" data-lang-fr="Contact" data-lang-ar="تواصل" data-lang-fa="تماس">Kontakt</a>
+      <a href="#contact" class="nav-book" data-en="Book a tour" data-lang-de="Tour buchen" data-lang-fr="Réserver un circuit" data-lang-ar="احجز جولة" data-lang-fa="رزرو تور">Rezerviši turu</a>
     </nav>
 
     <div class="nav-cta">
@@ -50,7 +51,7 @@
           <button data-lang="fa">فارسی</button>
         </div>
       </div>
-      <a href="#contact" class="btn btn-primary" data-en="Book a tour" data-lang-de="Tour buchen" data-lang-fr="Réserver un circuit" data-lang-ar="احجز جولة" data-lang-fa="رزرو تور">Rezerviši turu</a>
+      <a href="#contact" class="btn btn-primary header-book" data-en="Book a tour" data-lang-de="Tour buchen" data-lang-fr="Réserver un circuit" data-lang-ar="احجز جولة" data-lang-fa="رزرو تور">Rezerviši turu</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Meni">
         <span></span><span></span><span></span>
       </button>
@@ -119,7 +120,7 @@
     <div class="route-coord">WAYPOINT 02 — IZABERI SVOJU RUTU</div>
     <div class="section-head">
       <div class="eyebrow" data-en="Tours" data-lang-de="Touren" data-lang-fr="Circuits" data-lang-ar="الجولات" data-lang-fa="تورها">Ture</div>
-      <h2 data-en="Eight routes through Herzegovina" data-lang-de="Acht Routen durch die Herzegowina" data-lang-fr="Huit itinéraires à travers l'Herzégovine" data-lang-ar="ثماني طرق عبر الهرسك" data-lang-fa="هشت مسیر در سراسر هرزگوین">Osam ruta kroz Hercegovinu</h2>
+      <h2 data-en="Tours and services across Herzegovina" data-lang-de="Touren und Services durch die Herzegowina" data-lang-fr="Circuits et services à travers l'Herzégovine" data-lang-ar="جولات وخدمات عبر الهرسك" data-lang-fa="تورها و خدمات در سراسر هرزگوین">Ture i usluge kroz Hercegovinu</h2>
       <p data-en="Every tour is guided, with basic equipment and a local guide included." data-lang-de="Jede Tour wird geführt, inklusive Grundausrüstung und lokalem Guide." data-lang-fr="Chaque circuit est guidé, avec équipement de base et guide local inclus." data-lang-ar="كل جولة مصحوبة بمرشد، مع تضمين المعدات الأساسية ومرشد محلي." data-lang-fa="هر تور با راهنما برگزار می‌شود و تجهیزات پایه و راهنمای محلی شامل آن است.">Svaka tura je vođena, sa uključenom osnovnom opremom i lokalnim vodičem.</p>
       <span class="plan-ahead-note" data-en="📅 Plan ahead — popular dates fill up quickly." data-lang-de="📅 Planen Sie voraus — beliebte Termine sind schnell ausgebucht." data-lang-fr="📅 Planifiez à l'avance — les dates populaires se remplissent vite." data-lang-ar="📅 خططوا مسبقًا — المواعيد المرغوبة تُحجز بسرعة." data-lang-fa="📅 از قبل برنامه‌ریزی کنید — تاریخ‌های محبوب زود پر می‌شوند.">📅 Planirajte unaprijed — popularni termini se brzo popune.</span>
     </div>
@@ -289,6 +290,30 @@
         </div>
       </article>
 
+      <!-- 10 Prevoz / transferi -->
+      <article class="tour-card">
+        <div class="tour-media" style="background-image:url('prevoz.jpg')" role="img" aria-label="Kombi i luksuzni automobil za prevoz i transfere iz Trebinja">
+          <span class="tour-tag" data-en="Van or luxury car" data-lang-de="Kleinbus oder Luxuswagen" data-lang-fr="Minibus ou voiture de luxe" data-lang-ar="حافلة صغيرة أو سيارة فاخرة" data-lang-fa="ون یا خودروی لوکس">Kombi ili luksuzni auto</span>
+        </div>
+        <div class="tour-body">
+          <h3 data-en="Transport — transfers" data-lang-de="Transport — Transfers" data-lang-fr="Transport — transferts" data-lang-ar="النقل — تنقلات" data-lang-fa="حمل‌ونقل — ترانسفر">Prevoz — transferi</h3>
+          <p data-en="Transport in Trebinje and transfers from Sarajevo, Podgorica and Dubrovnik airports — comfortable, punctual and stress-free." data-lang-de="Transport in Trebinje und Transfers von den Flughäfen Sarajevo, Podgorica und Dubrovnik — bequem, pünktlich und stressfrei." data-lang-fr="Transport à Trebinje et transferts depuis les aéroports de Sarajevo, Podgorica et Dubrovnik — confortable, ponctuel et sans stress." data-lang-ar="نقل داخل تريبينيه وتوصيل من مطارات سراييفو وبودغوريتشا ودوبروفنيك — براحة ودقة وبلا توتر." data-lang-fa="حمل‌ونقل در تربینیه و ترانسفر از فرودگاه‌های سارایوو، پودگوریتسا و دوبرونیک — راحت، به‌موقع و بدون استرس.">Prevoz Trebinje i transfer sa aerodroma Sarajevo, Podgorica i Dubrovnik — udobno, tačno i bez stresa.</p>
+          <div class="tour-meta">
+            <span>🚐 <span data-en="Van or luxury car" data-lang-de="Kleinbus oder Luxusauto" data-lang-fr="Minibus ou voiture de luxe" data-lang-ar="حافلة صغيرة أو سيارة فاخرة" data-lang-fa="ون یا خودروی لوکس">Kombi ili luksuzni automobil</span></span>
+            <span>✈️ <span data-en="Airports: Sarajevo · Podgorica · Dubrovnik" data-lang-de="Flughäfen: Sarajevo · Podgorica · Dubrovnik" data-lang-fr="Aéroports : Sarajevo · Podgorica · Dubrovnik" data-lang-ar="المطارات: سراييفو · بودغوريتشا · دوبروفنيك" data-lang-fa="فرودگاه‌ها: سارایوو · پودگوریتسا · دوبرونیک">Aerodromi: Sarajevo · Podgorica · Dubrovnik</span></span>
+          </div>
+          <ul class="price-breakdown">
+            <li><span data-en="1–8 passengers" data-lang-de="1–8 Fahrgäste" data-lang-fr="1 à 8 passagers" data-lang-ar="1-8 ركاب" data-lang-fa="۱ تا ۸ مسافر">1–8 putnika</span> <b data-en="on request" data-lang-de="auf Anfrage" data-lang-fr="sur demande" data-lang-ar="عند الطلب" data-lang-fa="با درخواست">na upit</b></li>
+            <li><span data-en="8+ passengers" data-lang-de="8+ Fahrgäste" data-lang-fr="Plus de 8 passagers" data-lang-ar="أكثر من 8 ركاب" data-lang-fa="بیش از ۸ مسافر">8+ putnika</span> <b data-en="on request" data-lang-de="auf Anfrage" data-lang-fr="sur demande" data-lang-ar="عند الطلب" data-lang-fa="با درخواست">na upit</b></li>
+          </ul>
+          <div class="tour-footer">
+            <div class="tour-price"><span class="price-soon" data-en="Price depends on number of passengers" data-lang-de="Preis abhängig von der Passagierzahl" data-lang-fr="Prix selon le nombre de passagers" data-lang-ar="يعتمد السعر على عدد الركاب" data-lang-fa="قیمت بسته به تعداد مسافران">Cijena zavisi od broja putnika</span></div>
+            <a href="#contact" class="btn btn-ghost" data-en="Book" data-lang-de="Buchen" data-lang-fr="Réserver" data-lang-ar="احجز" data-lang-fa="رزرو">Rezerviši</a>
+          </div>
+        </div>
+      </article>
+
+
     </div>
   </div>
 </section>
@@ -311,7 +336,7 @@
         </div>
         <div class="stay-body">
           <h3 data-en="Tour + Accommodation" data-lang-de="Tour + Unterkunft" data-lang-fr="Circuit + Hébergement" data-lang-ar="جولة + إقامة" data-lang-fa="تور + اقامت">Tura + Smještaj</h3>
-          <p data-en="Combine any of our 8 tours with a stay in Trebinje — ideal for guests coming from outside the city who want a complete package without logistics to worry about." data-lang-de="Kombinieren Sie eine unserer 8 Touren mit einem Aufenthalt in Trebinje — ideal für Gäste von außerhalb, die ein Komplettpaket ohne Logistiksorgen wünschen." data-lang-fr="Combinez l'un de nos 8 circuits avec un séjour à Trebinje — idéal pour les visiteurs venus d'ailleurs qui souhaitent un forfait complet sans souci logistique." data-lang-ar="اجمعوا بين أي من جولاتنا الثماني وإقامة في تريبينيه — مثالي للضيوف القادمين من خارج المدينة الراغبين في باقة كاملة دون القلق بشأن التنظيم اللوجستي." data-lang-fa="هر یک از ۸ تور ما را با اقامت در تربینیه ترکیب کنید — ایده‌آل برای مهمانانی که از خارج شهر می‌آیند و بسته کاملی بدون دغدغه لجستیک می‌خواهند.">Kombinujte bilo koju od naših 8 tura sa
+          <p data-en="Combine any of our tours with a stay in Trebinje — ideal for guests coming from outside the city who want a complete package without logistics to worry about." data-lang-de="Kombinieren Sie eine unserer Touren mit einem Aufenthalt in Trebinje — ideal für Gäste von außerhalb, die ein Komplettpaket ohne Logistiksorgen wünschen." data-lang-fr="Combinez l'un de nos circuits avec un séjour à Trebinje — idéal pour les visiteurs venus d'ailleurs qui souhaitent un forfait complet sans souci logistique." data-lang-ar="اجمعوا بين أي من جولاتنا وإقامة في تريبينيه — مثالي للضيوف القادمين من خارج المدينة الراغبين في باقة كاملة دون القلق بشأن التنظيم اللوجستي." data-lang-fa="هر یک از تورهای ما را با اقامت در تربینیه ترکیب کنید — ایده‌آل برای مهمانانی که از خارج شهر می‌آیند و بسته کاملی بدون دغدغه لجستیک می‌خواهند.">Kombinujte bilo koju od naših tura sa
             noćenjem u Trebinju — pogodno za goste koji dolaze izvan grada
             i žele kompletan paket bez brige oko logistike.</p>
           <ul class="stay-features">
@@ -337,24 +362,6 @@
             <li data-en="Book directly or through a partner (links below)" data-lang-de="Direkt oder über einen Partner buchen (Links unten)" data-lang-fr="Réservez directement ou via un partenaire (liens ci-dessous)" data-lang-ar="احجز مباشرة أو عبر أحد الشركاء (الروابط أدناه)" data-lang-fa="رزرو مستقیم یا از طریق همکاران (لینک‌ها در پایین)">Rezervacija direktno ili preko partnera (linkovi ispod)</li>
           </ul>
           <a href="#contact" class="btn btn-ghost" data-en="Ask about accommodation" data-lang-de="Nach Unterkunft fragen" data-lang-fr="Demander un hébergement" data-lang-ar="استفسر عن الإقامة" data-lang-fa="درباره اقامت سوال کنید">Upit za smještaj</a>
-        </div>
-      </article>
-
-      <article class="stay-card">
-        <div class="stay-media" style="background-image:url('hero.jpg')">
-          <span class="tour-tag" data-en="Airport & city transfers" data-lang-de="Flughafen- & Stadttransfers" data-lang-fr="Transferts aéroport et ville" data-lang-ar="نقل من المطار والمدينة" data-lang-fa="ترانسفر فرودگاه و شهر">Prevoz iz drugih gradova</span>
-        </div>
-        <div class="stay-body">
-          <h3 data-en="Transport — transfers" data-lang-de="Transport — Transfers" data-lang-fr="Transport — transferts" data-lang-ar="النقل — تنقلات" data-lang-fa="حمل‌ونقل — ترانسفر">Prevoz — transferi</h3>
-          <p data-en="We organise transfers to Trebinje from nearby cities — making your arrival easy, wherever you're coming from." data-lang-de="Wir organisieren Transfers nach Trebinje aus nahegelegenen Städten — für eine einfache Anreise, egal von wo Sie kommen." data-lang-fr="Nous organisons des transferts vers Trebinje depuis les villes voisines — pour faciliter votre arrivée, d'où que vous veniez." data-lang-ar="ننظم النقل إلى تريبينيه من المدن القريبة — لتسهيل وصولكم أيًا كانت وجهتكم." data-lang-fa="ما ترانسفر به تربینیه را از شهرهای اطراف سازماندهی می‌کنیم — تا ورود شما را از هر جایی که می‌آیید آسان کنیم.">Organizujemo prevoz do Trebinja iz obližnjih gradova —
-            olakšavamo vam dolazak, bez obzira odakle krećete.</p>
-          <ul class="stay-features">
-            <li>Sarajevo</li>
-            <li>Dubrovnik</li>
-            <li>Podgorica</li>
-          </ul>
-          <div class="tour-price"><span class="price-soon" data-en="Price on request" data-lang-de="Preis auf Anfrage" data-lang-fr="Prix sur demande" data-lang-ar="السعر عند الطلب" data-lang-fa="قیمت با درخواست">Cijena na upit</span></div>
-          <a href="#contact" class="btn btn-ghost" data-en="Ask about transfer" data-lang-de="Nach Transfer fragen" data-lang-fr="Demander un transfert" data-lang-ar="استفسر عن النقل" data-lang-fa="درباره ترانسفر سوال کنید">Upit za prevoz</a>
         </div>
       </article>
     </div>
@@ -439,6 +446,7 @@
       <button data-filter="viaferrata" data-en="Via ferrata" data-lang-de="Klettersteig (Via Ferrata)" data-lang-fr="Via ferrata" data-lang-ar="فيا فيراتا" data-lang-fa="فیا فراتا">Via ferrata</button>
       <button data-filter="paragliding" data-en="Paragliding" data-lang-de="Gleitschirmfliegen" data-lang-fr="Parapente" data-lang-ar="الطيران الشراعي" data-lang-fa="پاراگلایدینگ">Paragliding</button>
       <button data-filter="skuteri" data-en="Scooters" data-lang-de="Roller" data-lang-fr="Scooters" data-lang-ar="دراجات نارية صغيرة" data-lang-fa="اسکوترها">Skuteri</button>
+      <button data-filter="prevoz" data-en="Transfers" data-lang-de="Transfers" data-lang-fr="Transferts" data-lang-ar="نقل" data-lang-fa="ترانسفر">Prevoz</button>
     </div>
 
     <div class="gallery-grid" id="galleryGrid">
@@ -599,21 +607,27 @@
       <p data-en="Send us an inquiry and we'll reply within 24h." data-lang-de="Senden Sie uns eine Anfrage und wir antworten innerhalb von 24 Stunden." data-lang-fr="Envoyez-nous une demande et nous répondrons sous 24h." data-lang-ar="أرسلوا لنا استفسارًا وسنرد خلال 24 ساعة." data-lang-fa="درخواست خود را برای ما ارسال کنید و ما ظرف ۲۴ ساعت پاسخ می‌دهیم.">Pošaljite upit i javljamo se u roku od 24h.</p>
     </div>
 
+    <div class="quick-actions">
+      <a class="qa" href="tel:+387644499115">📞 <span data-en="Call" data-lang-de="Anrufen" data-lang-fr="Appeler" data-lang-ar="اتصال" data-lang-fa="تماس تلفنی">Pozovi</span> <bdi dir="ltr" class="qa-num">+387 64 44 99 115</bdi></a>
+      <a class="qa" href="https://wa.me/387644499115" target="_blank" rel="noopener">💬 <span>WhatsApp</span> <bdi dir="ltr" class="qa-num">+387 64 44 99 115</bdi></a>
+      <a class="qa" href="mailto:herzroutes@gmail.com">✉️ Email</a>
+    </div>
+
     <div class="contact-grid">
       <div>
         <!-- Forma otvara korisnikov email program sa popunjenom porukom ka herzroutes@gmail.com -->
         <form action="mailto:herzroutes@gmail.com" method="POST" enctype="text/plain">
           <div class="form-field">
             <label for="name" data-en="Full name" data-lang-de="Vollständiger Name" data-lang-fr="Nom complet" data-lang-ar="الاسم الكامل" data-lang-fa="نام و نام خانوادگی">Ime i prezime</label>
-            <input type="text" id="name" name="name" placeholder="Vaše ime" data-en-placeholder="Your name" required>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Vaše ime" data-en-placeholder="Your name" required>
           </div>
           <div class="form-field">
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="vas@email.com" required>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="vas@email.com" required>
           </div>
           <div class="form-field">
             <label for="phone" data-en="Phone" data-lang-de="Telefon" data-lang-fr="Téléphone" data-lang-ar="الهاتف" data-lang-fa="تلفن">Telefon</label>
-            <input type="tel" id="phone" name="phone" placeholder="+387 6X XXX XXX">
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+387 6X XXX XXX">
           </div>
           <div class="form-field">
             <label for="tour" data-en="Choose a tour" data-lang-de="Tour auswählen" data-lang-fr="Choisissez un circuit" data-lang-ar="اختر جولة" data-lang-fa="یک تور انتخاب کنید">Odaberi turu</label>
@@ -682,7 +696,7 @@
         <ul class="contact-info-list">
           <li>📍 <span data-en="Trebinje, Bosnia and Herzegovina" data-lang-de="Trebinje, Bosnien und Herzegowina" data-lang-fr="Trebinje, Bosnie-Herzégovine" data-lang-ar="تريبينيه، البوسنة والهرسك" data-lang-fa="تربینیه، بوسنی و هرزگوین">Trebinje, Bosna i Hercegovina</span></li>
           <li>✉️ herzroutes@gmail.com</li>
-          <li>📞 <a href="tel:+38764449915" style="color:inherit;">+387 64 44 99 115</a></li>
+          <li>📞 <a href="tel:+387644499115" style="color:inherit;"><bdi dir="ltr">+387 64 44 99 115</bdi></a></li>
         </ul>
 
         <div class="social-row">
@@ -741,7 +755,7 @@
   </div>
 </footer>
 
-<a href="https://wa.me/38764449915" class="floating-whatsapp" aria-label="WhatsApp kontakt" target="_blank" rel="noopener">💬</a>
+<a href="https://wa.me/387644499115" class="floating-whatsapp" aria-label="WhatsApp +387 64 44 99 115" title="WhatsApp +387 64 44 99 115" target="_blank" rel="noopener">💬</a>
 <button class="back-to-top" id="backToTop" aria-label="Nazad na vrh">↑</button>
 
 <script src="script.js"></script>

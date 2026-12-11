@@ -123,15 +123,51 @@ document.addEventListener('DOMContentLoaded', () => {
     stayField.style.display = needsStay.checked ? 'block' : 'none';
   });
 
-  /* ---------- Mobile menu ---------- */
+  /* ---------- Mobile menu (accessible) ---------- */
   const header = document.getElementById('siteHeader');
   const hamburger = document.getElementById('hamburgerBtn');
-  hamburger?.addEventListener('click', () => {
-    header.classList.toggle('menu-open');
+  function setMenu(open) {
+    header.classList.toggle('menu-open', open);
+    hamburger?.setAttribute('aria-expanded', String(open));
+  }
+  hamburger?.setAttribute('aria-expanded', 'false');
+  hamburger?.setAttribute('aria-controls', 'siteNav');
+  hamburger?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setMenu(!header.classList.contains('menu-open'));
   });
   document.querySelectorAll('.nav-links a').forEach(a => {
-    a.addEventListener('click', () => header.classList.remove('menu-open'));
+    a.addEventListener('click', () => setMenu(false));
   });
+  document.addEventListener('click', (e) => {
+    if (!header.contains(e.target)) setMenu(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { setMenu(false); closeLangMenu(); }
+  });
+
+  /* ---------- Header shadow on scroll + active section link ---------- */
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]:not(.nav-book)'));
+  const sectionMap = new Map();
+  navLinks.forEach(a => {
+    const sec = document.querySelector(a.getAttribute('href'));
+    if (sec) sectionMap.set(sec, a);
+  });
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          navLinks.forEach(l => l.classList.remove('active'));
+          sectionMap.get(en.target)?.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sectionMap.forEach((_, sec) => io.observe(sec));
+  }
 
   /* ---------- Gallery data ---------- *
    * Zamijeni "img" putanje stvarnim fotografijama.
@@ -155,6 +191,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { cat: 'paragliding', img: 'paragliding2.jpg' },
     { cat: 'skuteri', img: 'skuteri.jpg' },
     { cat: 'skuteri', img: 'skuteri2.jpg' },
+    { cat: 'prevoz', img: 'prevoz.jpg' },
+    { cat: 'prevoz', img: 'prevoz2.jpg' },
   ];
 
   const grid = document.getElementById('galleryGrid');
